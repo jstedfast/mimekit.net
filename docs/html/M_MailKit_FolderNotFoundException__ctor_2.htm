@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>FolderNotFoundException(String) Constructor</title>
-    <meta name="Title" content="FolderNotFoundException(String)" />
-    <meta name="Help.Id" content="M:MailKit.FolderNotFoundException.#ctor(System.String)" />
+    <title>FolderNotFoundException(String, String, Exception) Constructor</title>
+    <meta name="Title" content="FolderNotFoundException(String, String, Exception)" />
+    <meta name="Help.Id" content="M:MailKit.FolderNotFoundException.#ctor(System.String,System.String,System.Exception)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MailKit" />
     <meta name="guid" content="M_MailKit_FolderNotFoundException__ctor_2" />
     <meta name="Description" content="Initializes a new instance of the class." />
-    <meta name="tocParentId" content="102" />
+    <meta name="tocParentId" content="105" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,28 +103,30 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Folder<wbr />Not<wbr />Found<wbr />Exception(String) Constructor</h1>
+            <h1>Folder<wbr />Not<wbr />Found<wbr />Exception(String, String, Exception) Constructor</h1>
             <div class="summary">
             Initializes a new instance of the <a href="T_MailKit_FolderNotFoundException.htm">FolderNotFoundException</a> class.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MailKit.htm">MailKit</a><br /><strong>Assembly:</strong> MailKit (in MailKit.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">FolderNotFoundException</span>(
-	<span class="identifier">string</span> <span class="parameter">folderName</span>
-)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">folderName</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The name of the folder.</dd></dl></div>
+              <strong>Namespace:</strong> <a href="N_MailKit.htm">MailKit</a><br /><strong>Assembly:</strong> MailKit (in MailKit.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">FolderNotFoundException</span>(
+	<span class="identifier">string</span> <span class="parameter">message</span>,
+	<span class="identifier">string</span> <span class="parameter">folderName</span>,
+	<span class="identifier">Exception</span> <span class="parameter">innerException</span>
+)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">message</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The error message.</dd><dt class="has-text-weight-normal"><span class="parameter">folderName</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The name of the folder.</dd><dt class="has-text-weight-normal"><span class="parameter">innerException</span>  <a href="https://learn.microsoft.com/dotnet/api/system.exception" target="_blank" rel="noopener noreferrer">Exception</a></dt><dd>The inner exception.</dd></dl></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
             Creates a new <a href="T_MailKit_FolderNotFoundException.htm">FolderNotFoundException</a>.
             </div>
             <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDDCSection">
+            <div id="IDFCSection">
               <table class="table is-hoverable">
                 <tr>
                   <td>
                     <a href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a>
                   </td>
                   <td>
-                    <span class="parameter">folderName</span> is <span class="keyword"><span id="LSTA8E30F2E_0" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
+                    <span class="parameter">folderName</span> is <span class="keyword"><span id="LST7BE67481_0" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
             </td>
                 </tr>
               </table>

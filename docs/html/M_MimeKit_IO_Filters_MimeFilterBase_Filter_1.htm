@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>MimeFilterBase.Filter(Byte[], Int32, Int32, Int32, Int32) Method</title>
-    <meta name="Title" content="Filter(Byte[], Int32, Int32, Int32, Int32)" />
-    <meta name="Help.Id" content="M:MimeKit.IO.Filters.MimeFilterBase.Filter(System.Byte[],System.Int32,System.Int32,System.Int32@,System.Int32@)" />
+    <title>MimeFilterBase.Filter(Byte[], Int32, Int32, Int32, Int32, Boolean) Method</title>
+    <meta name="Title" content="Filter(Byte[], Int32, Int32, Int32, Int32, Boolean)" />
+    <meta name="Help.Id" content="M:MimeKit.IO.Filters.MimeFilterBase.Filter(System.Byte[],System.Int32,System.Int32,System.Int32@,System.Int32@,System.Boolean)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MimeKit.IO.Filters" />
     <meta name="guid" content="M_MimeKit_IO_Filters_MimeFilterBase_Filter_1" />
     <meta name="Description" content="Filter the specified input." />
-    <meta name="tocParentId" content="1729" />
+    <meta name="tocParentId" content="1766" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,45 +103,24 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Mime<wbr />Filter<wbr />Base<span id="LSTD1851715_0" data-languageSpecificText="cpp=::|nu=."></span>Filter(<span id="LSTD1851715_1" data-languageSpecificText="cpp=array&lt;"></span>Byte<span id="LSTD1851715_2" data-languageSpecificText="cpp=&gt;|vb=()|nu=[]"></span>, Int<wbr />32, Int<wbr />32, Int<wbr />32<span id="LSTD1851715_3" data-languageSpecificText="cpp=%"></span>, Int<wbr />32<span id="LSTD1851715_4" data-languageSpecificText="cpp=%"></span>) Method</h1>
+            <h1>Mime<wbr />Filter<wbr />Base<span id="LSTFD166E2E_0" data-languageSpecificText="cpp=::|nu=."></span>Filter(<span id="LSTFD166E2E_1" data-languageSpecificText="cpp=array&lt;"></span>Byte<span id="LSTFD166E2E_2" data-languageSpecificText="cpp=&gt;|vb=()|nu=[]"></span>, Int<wbr />32, Int<wbr />32, Int<wbr />32<span id="LSTFD166E2E_3" data-languageSpecificText="cpp=%"></span>, Int<wbr />32<span id="LSTFD166E2E_4" data-languageSpecificText="cpp=%"></span>, Boolean) Method</h1>
             <div class="summary">
             Filter the specified input.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit_IO_Filters.htm">MimeKit.IO.Filters</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">byte</span>[] <span class="identifier">Filter</span>(
+              <strong>Namespace:</strong> <a href="N_MimeKit_IO_Filters.htm">MimeKit.IO.Filters</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">protected</span> <span class="keyword">abstract</span> <span class="identifier">byte</span>[] <span class="identifier">Filter</span>(
 	<span class="identifier">byte</span>[] <span class="parameter">input</span>,
 	<span class="identifier">int</span> <span class="parameter">startIndex</span>,
 	<span class="identifier">int</span> <span class="parameter">length</span>,
 	<span class="keyword">out</span> <span class="identifier">int</span> <span class="parameter">outputIndex</span>,
-	<span class="keyword">out</span> <span class="identifier">int</span> <span class="parameter">outputLength</span>
-)</code></pre></div></div><h4 class="quickLinkHeader">Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">input</span>  <span id="LSTD1851715_5" data-languageSpecificText="cpp=array&lt;"></span><a href="https://learn.microsoft.com/dotnet/api/system.byte" target="_blank" rel="noopener noreferrer">Byte</a><span id="LSTD1851715_6" data-languageSpecificText="cpp=&gt;|vb=()|nu=[]"></span></dt><dd>The input buffer.</dd><dt class="has-text-weight-normal"><span class="parameter">startIndex</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>The starting index of the input buffer.</dd><dt class="has-text-weight-normal"><span class="parameter">length</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>The number of bytes of the input to filter.</dd><dt class="has-text-weight-normal"><span class="parameter">outputIndex</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a><span id="LSTD1851715_7" data-languageSpecificText="cpp=%"></span></dt><dd>The starting index of the output in the returned buffer.</dd><dt class="has-text-weight-normal"><span class="parameter">outputLength</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a><span id="LSTD1851715_8" data-languageSpecificText="cpp=%"></span></dt><dd>The length of the output buffer.</dd></dl><h4 class="quickLinkHeader">Return Value</h4><span id="LSTD1851715_9" data-languageSpecificText="cpp=array&lt;"></span><a href="https://learn.microsoft.com/dotnet/api/system.byte" target="_blank" rel="noopener noreferrer">Byte</a><span id="LSTD1851715_10" data-languageSpecificText="cpp=&gt;|vb=()|nu=[]"></span><br />The filtered output.<h4 class="quickLinkHeader">Implements</h4><a href="M_MimeKit_IO_Filters_IMimeFilter_Filter.htm">IMimeFilter<span id="LSTD1851715_11" data-languageSpecificText="cs=.|vb=.|cpp=::|nu=.|fs=."></span>Filter(<span id="LSTD1851715_12" data-languageSpecificText="cpp=array&lt;"></span>Byte<span id="LSTD1851715_13" data-languageSpecificText="cpp=&gt;|cs=[]|vb=()|nu=[]|fs=[]"></span>, Int32, Int32, Int32<span id="LSTD1851715_14" data-languageSpecificText="cpp=%"></span>, Int32<span id="LSTD1851715_15" data-languageSpecificText="cpp=%"></span>)</a><br /></div>
+	<span class="keyword">out</span> <span class="identifier">int</span> <span class="parameter">outputLength</span>,
+	<span class="identifier">bool</span> <span class="parameter">flush</span>
+)</code></pre></div></div><h4 class="quickLinkHeader">Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">input</span>  <span id="LSTFD166E2E_5" data-languageSpecificText="cpp=array&lt;"></span><a href="https://learn.microsoft.com/dotnet/api/system.byte" target="_blank" rel="noopener noreferrer">Byte</a><span id="LSTFD166E2E_6" data-languageSpecificText="cpp=&gt;|vb=()|nu=[]"></span></dt><dd>The input buffer.</dd><dt class="has-text-weight-normal"><span class="parameter">startIndex</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>The starting index of the input buffer.</dd><dt class="has-text-weight-normal"><span class="parameter">length</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>The length of the input buffer, starting at <span class="parameter">startIndex</span>.</dd><dt class="has-text-weight-normal"><span class="parameter">outputIndex</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a><span id="LSTFD166E2E_7" data-languageSpecificText="cpp=%"></span></dt><dd>The output index.</dd><dt class="has-text-weight-normal"><span class="parameter">outputLength</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a><span id="LSTFD166E2E_8" data-languageSpecificText="cpp=%"></span></dt><dd>The output length.</dd><dt class="has-text-weight-normal"><span class="parameter">flush</span>  <a href="https://learn.microsoft.com/dotnet/api/system.boolean" target="_blank" rel="noopener noreferrer">Boolean</a></dt><dd>If set to <span class="keyword"><span id="LSTFD166E2E_9" data-languageSpecificText="vb=True|nu=true"></span></span>, all internally buffered data should be flushed to the output buffer.</dd></dl><h4 class="quickLinkHeader">Return Value</h4><span id="LSTFD166E2E_10" data-languageSpecificText="cpp=array&lt;"></span><a href="https://learn.microsoft.com/dotnet/api/system.byte" target="_blank" rel="noopener noreferrer">Byte</a><span id="LSTFD166E2E_11" data-languageSpecificText="cpp=&gt;|vb=()|nu=[]"></span><br />The filtered output.</div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
             Filters the specified input buffer starting at the given index,
             spanning across the specified number of bytes.
-            </div>
-            <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDICSection">
-              <table class="table is-hoverable">
-                <tr>
-                  <td>
-                    <a href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a>
-                  </td>
-                  <td>
-                    <span class="parameter">input</span> is <span class="keyword"><span id="LSTD1851715_16" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
-            </td>
-                </tr>
-                <tr>
-                  <td>
-                    <a href="https://learn.microsoft.com/dotnet/api/system.argumentoutofrangeexception" target="_blank" rel="noopener noreferrer">ArgumentOutOfRangeException</a>
-                  </td>
-                  <td>
-                    <span class="parameter">startIndex</span> and <span class="parameter">length</span> do not specify
-            a valid range in the <span class="parameter">input</span> byte array.
-            </td>
-                </tr>
-              </table>
             </div>
             <h2 class="quickLinkHeader">See Also</h2>
             <div id="seeAlsoSection">
@@ -172,16 +151,10 @@
                     <li>
                       <a class="quickLink">Return Value</a>
                     </li>
-                    <li>
-                      <a class="quickLink">Implements</a>
-                    </li>
                   </ul>
                 </li>
                 <li>
                   <a class="quickLink">Remarks</a>
-                </li>
-                <li>
-                  <a class="quickLink">Exceptions</a>
                 </li>
                 <li>
                   <a class="quickLink">See Also</a>

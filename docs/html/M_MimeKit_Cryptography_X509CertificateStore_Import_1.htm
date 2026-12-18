@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>X509CertificateStore.Import(Byte[]) Method</title>
-    <meta name="Title" content="Import(Byte[])" />
-    <meta name="Help.Id" content="M:MimeKit.Cryptography.X509CertificateStore.Import(System.Byte[])" />
+    <title>X509CertificateStore.Import(Byte[], String) Method</title>
+    <meta name="Title" content="Import(Byte[], String)" />
+    <meta name="Help.Id" content="M:MimeKit.Cryptography.X509CertificateStore.Import(System.Byte[],System.String)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MimeKit.Cryptography" />
     <meta name="guid" content="M_MimeKit_Cryptography_X509CertificateStore_Import_1" />
-    <meta name="Description" content="Imports the certificate(s) from the specified byte array." />
-    <meta name="tocParentId" content="1582" />
+    <meta name="Description" content="Imports certificates and private keys from the specified byte array." />
+    <meta name="tocParentId" content="1619" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,29 +103,34 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>X509Certificate<wbr />Store<span id="LST33C1B26B_0" data-languageSpecificText="cpp=::|nu=."></span>Import(<span id="LST33C1B26B_1" data-languageSpecificText="cpp=array&lt;"></span>Byte<span id="LST33C1B26B_2" data-languageSpecificText="cpp=&gt;|vb=()|nu=[]"></span>) Method</h1>
+            <h1>X509Certificate<wbr />Store<span id="LSTD76726A9_0" data-languageSpecificText="cpp=::|nu=."></span>Import(<span id="LSTD76726A9_1" data-languageSpecificText="cpp=array&lt;"></span>Byte<span id="LSTD76726A9_2" data-languageSpecificText="cpp=&gt;|vb=()|nu=[]"></span>, String) Method</h1>
             <div class="summary">
-            Imports the certificate(s) from the specified byte array.
+            Imports certificates and private keys from the specified byte array.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit_Cryptography.htm">MimeKit.Cryptography</a><br /><strong>Assembly:</strong> MimeKit.Cryptography (in MimeKit.Cryptography.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">void</span> <span class="identifier">Import</span>(
-	<span class="identifier">byte</span>[] <span class="parameter">rawData</span>
-)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">rawData</span>  <span id="LST33C1B26B_3" data-languageSpecificText="cpp=array&lt;"></span><a href="https://learn.microsoft.com/dotnet/api/system.byte" target="_blank" rel="noopener noreferrer">Byte</a><span id="LST33C1B26B_4" data-languageSpecificText="cpp=&gt;|vb=()|nu=[]"></span></dt><dd>The raw certificate data.</dd></dl></div>
+              <strong>Namespace:</strong> <a href="N_MimeKit_Cryptography.htm">MimeKit.Cryptography</a><br /><strong>Assembly:</strong> MimeKit.Cryptography (in MimeKit.Cryptography.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">void</span> <span class="identifier">Import</span>(
+	<span class="identifier">byte</span>[] <span class="parameter">rawData</span>,
+	<span class="identifier">string</span> <span class="parameter">password</span>
+)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">rawData</span>  <span id="LSTD76726A9_3" data-languageSpecificText="cpp=array&lt;"></span><a href="https://learn.microsoft.com/dotnet/api/system.byte" target="_blank" rel="noopener noreferrer">Byte</a><span id="LSTD76726A9_4" data-languageSpecificText="cpp=&gt;|vb=()|nu=[]"></span></dt><dd>The raw certificate data.</dd><dt class="has-text-weight-normal"><span class="parameter">password</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The password to unlock the raw data.</dd></dl></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
-            Imports the certificate(s) from the specified byte array.
+              <p>Imports certificates and private keys from the specified pkcs12 stream.</p>
             </div>
             <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDDCSection">
+            <div id="IDECSection">
               <table class="table is-hoverable">
                 <tr>
                   <td>
                     <a href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a>
                   </td>
                   <td>
-                    <span class="parameter">rawData</span> is <span class="keyword"><span id="LST33C1B26B_5" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
-            </td>
+                    <p>
+                      <span class="parameter">rawData</span> is <span class="keyword"><span id="LSTD76726A9_5" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
+                    <p>-or-</p>
+                    <p>
+                      <span class="parameter">password</span> is <span class="keyword"><span id="LSTD76726A9_6" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
+                  </td>
                 </tr>
               </table>
             </div>

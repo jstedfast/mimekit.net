@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>Rfc2047.EncodeText(FormatOptions, Encoding, String) Method</title>
-    <meta name="Title" content="EncodeText(FormatOptions, Encoding, String)" />
-    <meta name="Help.Id" content="M:MimeKit.Utils.Rfc2047.EncodeText(MimeKit.FormatOptions,System.Text.Encoding,System.String)" />
+    <title>Rfc2047.EncodeText(FormatOptions, Encoding, String, Int32, Int32) Method</title>
+    <meta name="Title" content="EncodeText(FormatOptions, Encoding, String, Int32, Int32)" />
+    <meta name="Help.Id" content="M:MimeKit.Utils.Rfc2047.EncodeText(MimeKit.FormatOptions,System.Text.Encoding,System.String,System.Int32,System.Int32)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MimeKit.Utils" />
     <meta name="guid" content="M_MimeKit_Utils_Rfc2047_EncodeText_1" />
     <meta name="Description" content="Encode unstructured text." />
-    <meta name="tocParentId" content="1991" />
+    <meta name="tocParentId" content="2034" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,24 +103,26 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Rfc<wbr />2047<span id="LST76629296_0" data-languageSpecificText="cpp=::|nu=."></span>Encode<wbr />Text(Format<wbr />Options, Encoding, String) Method</h1>
+            <h1>Rfc<wbr />2047<span id="LST785DD1F8_0" data-languageSpecificText="cpp=::|nu=."></span>Encode<wbr />Text(Format<wbr />Options, Encoding, String, Int<wbr />32, Int<wbr />32) Method</h1>
             <div class="summary">
             Encode unstructured text.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit_Utils.htm">MimeKit.Utils</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">static</span> <span class="identifier">byte</span>[] <span class="identifier">EncodeText</span>(
+              <strong>Namespace:</strong> <a href="N_MimeKit_Utils.htm">MimeKit.Utils</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">static</span> <span class="identifier">byte</span>[] <span class="identifier">EncodeText</span>(
 	<span class="identifier">FormatOptions</span> <span class="parameter">options</span>,
 	<span class="identifier">Encoding</span> <span class="parameter">charset</span>,
-	<span class="identifier">string</span> <span class="parameter">text</span>
-)</code></pre></div></div><h4 class="quickLinkHeader">Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">options</span>  <a href="T_MimeKit_FormatOptions.htm">FormatOptions</a></dt><dd>The formatting options</dd><dt class="has-text-weight-normal"><span class="parameter">charset</span>  <a href="https://learn.microsoft.com/dotnet/api/system.text.encoding" target="_blank" rel="noopener noreferrer">Encoding</a></dt><dd>The charset encoding.</dd><dt class="has-text-weight-normal"><span class="parameter">text</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The text to encode.</dd></dl><h4 class="quickLinkHeader">Return Value</h4><span id="LST76629296_1" data-languageSpecificText="cpp=array&lt;"></span><a href="https://learn.microsoft.com/dotnet/api/system.byte" target="_blank" rel="noopener noreferrer">Byte</a><span id="LST76629296_2" data-languageSpecificText="cpp=&gt;|vb=()|nu=[]"></span><br />The encoded text.</div>
+	<span class="identifier">string</span> <span class="parameter">text</span>,
+	<span class="identifier">int</span> <span class="parameter">startIndex</span>,
+	<span class="identifier">int</span> <span class="parameter">count</span>
+)</code></pre></div></div><h4 class="quickLinkHeader">Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">options</span>  <a href="T_MimeKit_FormatOptions.htm">FormatOptions</a></dt><dd>The formatting options</dd><dt class="has-text-weight-normal"><span class="parameter">charset</span>  <a href="https://learn.microsoft.com/dotnet/api/system.text.encoding" target="_blank" rel="noopener noreferrer">Encoding</a></dt><dd>The charset encoding.</dd><dt class="has-text-weight-normal"><span class="parameter">text</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The text to encode.</dd><dt class="has-text-weight-normal"><span class="parameter">startIndex</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>The starting index of the phrase to encode.</dd><dt class="has-text-weight-normal"><span class="parameter">count</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>The number of characters to encode.</dd></dl><h4 class="quickLinkHeader">Return Value</h4><span id="LST785DD1F8_1" data-languageSpecificText="cpp=array&lt;"></span><a href="https://learn.microsoft.com/dotnet/api/system.byte" target="_blank" rel="noopener noreferrer">Byte</a><span id="LST785DD1F8_2" data-languageSpecificText="cpp=&gt;|vb=()|nu=[]"></span><br />The encoded text.</div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
             Encodes the unstructured text according to the rules of rfc2047
             using the specified charset encoding and formatting options.
             </div>
             <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDGCSection">
+            <div id="IDICSection">
               <table class="table is-hoverable">
                 <tr>
                   <td>
@@ -128,14 +130,23 @@
                   </td>
                   <td>
                     <p>
-                      <span class="parameter">options</span> is <span class="keyword"><span id="LST76629296_3" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
+                      <span class="parameter">options</span> is <span class="keyword"><span id="LST785DD1F8_3" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
                     <p>-or-</p>
                     <p>
-                      <span class="parameter">charset</span> is <span class="keyword"><span id="LST76629296_4" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
+                      <span class="parameter">charset</span> is <span class="keyword"><span id="LST785DD1F8_4" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
                     <p>-or-</p>
                     <p>
-                      <span class="parameter">text</span> is <span class="keyword"><span id="LST76629296_5" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
+                      <span class="parameter">text</span> is <span class="keyword"><span id="LST785DD1F8_5" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
                   </td>
+                </tr>
+                <tr>
+                  <td>
+                    <a href="https://learn.microsoft.com/dotnet/api/system.argumentoutofrangeexception" target="_blank" rel="noopener noreferrer">ArgumentOutOfRangeException</a>
+                  </td>
+                  <td>
+                    <span class="parameter">startIndex</span> and <span class="parameter">count</span> do not specify
+            a valid range in the byte array.
+            </td>
                 </tr>
               </table>
             </div>

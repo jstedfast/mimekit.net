@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>GroupAddress(String) Constructor</title>
-    <meta name="Title" content="GroupAddress(String)" />
-    <meta name="Help.Id" content="M:MimeKit.GroupAddress.#ctor(System.String)" />
+    <title>GroupAddress(String, IEnumerable&lt;InternetAddress&gt;) Constructor</title>
+    <meta name="Title" content="GroupAddress(String, IEnumerable&lt;InternetAddress&gt;)" />
+    <meta name="Help.Id" content="M:MimeKit.GroupAddress.#ctor(System.String,System.Collections.Generic.IEnumerable{MimeKit.InternetAddress})" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MimeKit" />
     <meta name="guid" content="M_MimeKit_GroupAddress__ctor_1" />
     <meta name="Description" content="Initialize a new instance of the class." />
-    <meta name="tocParentId" content="931" />
+    <meta name="tocParentId" content="934" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,18 +103,19 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Group<wbr />Address(String) Constructor</h1>
+            <h1>Group<wbr />Address(String, IEnumerable<span id="LST2233B419_0" data-languageSpecificText="cpp=&lt;|cs=&lt;|fs=&lt;|vb=(Of |nu=("></span>Internet<wbr />Address<span id="LST2233B419_1" data-languageSpecificText="cpp=&gt;|cs=&gt;|fs=&gt;|vb=)|nu=)"></span>) Constructor</h1>
             <div class="summary">
             Initialize a new instance of the <a href="T_MimeKit_GroupAddress.htm">GroupAddress</a> class.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit.htm">MimeKit</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">GroupAddress</span>(
-	<span class="identifier">string</span>? <span class="parameter">name</span>
-)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">name</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The name of the group.</dd></dl></div>
+              <strong>Namespace:</strong> <a href="N_MimeKit.htm">MimeKit</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">GroupAddress</span>(
+	<span class="identifier">string</span>? <span class="parameter">name</span>,
+	<span class="identifier">IEnumerable</span>&lt;<span class="identifier">InternetAddress</span>&gt; <span class="parameter">addresses</span>
+)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">name</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The name of the group.</dd><dt class="has-text-weight-normal"><span class="parameter">addresses</span>  <a href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1" target="_blank" rel="noopener noreferrer">IEnumerable</a><span id="LST2233B419_2" data-languageSpecificText="cpp=&lt;|cs=&lt;|fs=&lt;|vb=(Of |nu=("></span><a href="T_MimeKit_InternetAddress.htm">InternetAddress</a><span id="LST2233B419_3" data-languageSpecificText="cpp=&gt;|cs=&gt;|fs=&gt;|vb=)|nu=)"></span></dt><dd>A list of addresses.</dd></dl></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
-            Creates a new <a href="T_MimeKit_GroupAddress.htm">GroupAddress</a> with the specified name.
+            Creates a new <a href="T_MimeKit_GroupAddress.htm">GroupAddress</a> with the specified name and list of addresses.
             </div>
             <h2 class="quickLinkHeader">See Also</h2>
             <div id="seeAlsoSection">

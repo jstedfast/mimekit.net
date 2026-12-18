@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>StoreLabelsRequest(StoreAction, IEnumerable&lt;String&gt;) Constructor</title>
-    <meta name="Title" content="StoreLabelsRequest(StoreAction, IEnumerable&lt;String&gt;)" />
-    <meta name="Help.Id" content="M:MailKit.StoreLabelsRequest.#ctor(MailKit.StoreAction,System.Collections.Generic.IEnumerable{System.String})" />
+    <title>StoreLabelsRequest(StoreAction) Constructor</title>
+    <meta name="Title" content="StoreLabelsRequest(StoreAction)" />
+    <meta name="Help.Id" content="M:MailKit.StoreLabelsRequest.#ctor(MailKit.StoreAction)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MailKit" />
     <meta name="guid" content="M_MailKit_StoreLabelsRequest__ctor" />
     <meta name="Description" content="Initializes a new instance of the class." />
-    <meta name="tocParentId" content="436" />
+    <meta name="tocParentId" content="439" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,32 +103,18 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Store<wbr />Labels<wbr />Request(Store<wbr />Action, IEnumerable<span id="LSTF6793035_0" data-languageSpecificText="cpp=&lt;|cs=&lt;|fs=&lt;|vb=(Of |nu=("></span>String<span id="LSTF6793035_1" data-languageSpecificText="cpp=&gt;|cs=&gt;|fs=&gt;|vb=)|nu=)"></span>) Constructor</h1>
+            <h1>Store<wbr />Labels<wbr />Request(Store<wbr />Action) Constructor</h1>
             <div class="summary">
             Initializes a new instance of the <a href="T_MailKit_StoreLabelsRequest.htm">StoreLabelsRequest</a> class.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MailKit.htm">MailKit</a><br /><strong>Assembly:</strong> MailKit (in MailKit.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">StoreLabelsRequest</span>(
-	<span class="identifier">StoreAction</span> <span class="parameter">action</span>,
-	<span class="identifier">IEnumerable</span>&lt;<span class="identifier">string</span>&gt; <span class="parameter">labels</span>
-)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">action</span>  <a href="T_MailKit_StoreAction.htm">StoreAction</a></dt><dd>The store action to perform.</dd><dt class="has-text-weight-normal"><span class="parameter">labels</span>  <a href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1" target="_blank" rel="noopener noreferrer">IEnumerable</a><span id="LSTF6793035_2" data-languageSpecificText="cpp=&lt;|cs=&lt;|fs=&lt;|vb=(Of |nu=("></span><a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a><span id="LSTF6793035_3" data-languageSpecificText="cpp=&gt;|cs=&gt;|fs=&gt;|vb=)|nu=)"></span></dt><dd>The custom keywords to add, remove or set on the message.</dd></dl></div>
+              <strong>Namespace:</strong> <a href="N_MailKit.htm">MailKit</a><br /><strong>Assembly:</strong> MailKit (in MailKit.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">StoreLabelsRequest</span>(
+	<span class="identifier">StoreAction</span> <span class="parameter">action</span>
+)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">action</span>  <a href="T_MailKit_StoreAction.htm">StoreAction</a></dt><dd>The store action to perform.</dd></dl></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
             Creates a new <a href="T_MailKit_StoreLabelsRequest.htm">StoreLabelsRequest</a>.
-            </div>
-            <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDECSection">
-              <table class="table is-hoverable">
-                <tr>
-                  <td>
-                    <a href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a>
-                  </td>
-                  <td>
-                    <span class="parameter">labels</span> is <span class="keyword"><span id="LSTF6793035_4" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
-            </td>
-                </tr>
-              </table>
             </div>
             <h2 class="quickLinkHeader">See Also</h2>
             <div id="seeAlsoSection">
@@ -155,9 +141,6 @@
                 </li>
                 <li>
                   <a class="quickLink">Remarks</a>
-                </li>
-                <li>
-                  <a class="quickLink">Exceptions</a>
                 </li>
                 <li>
                   <a class="quickLink">See Also</a>

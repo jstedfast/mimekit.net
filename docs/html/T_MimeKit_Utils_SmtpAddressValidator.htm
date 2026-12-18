@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -30,7 +30,7 @@
     <meta name="container" content="MimeKit.Utils" />
     <meta name="guid" content="T_MimeKit_Utils_SmtpAddressValidator" />
     <meta name="Description" content="A validator for (non-internationalized) SMTP email addresses." />
-    <meta name="tocParentId" content="1974" />
+    <meta name="tocParentId" content="2017" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -109,7 +109,7 @@
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit_Utils.htm">MimeKit.Utils</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">static</span> <span class="keyword">class</span> <span class="identifier">SmtpAddressValidator</span></code></pre></div></div><dl class="inheritanceHierarchy"><dt>Inheritance</dt><dd><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  <span class="icon is-small"><i class="fa fa-arrow-right"></i></span>  <span class="selflink">SmtpAddressValidator</span></dd></dl></div>
+              <strong>Namespace:</strong> <a href="N_MimeKit_Utils.htm">MimeKit.Utils</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">static</span> <span class="keyword">class</span> <span class="identifier">SmtpAddressValidator</span></code></pre></div></div><dl class="inheritanceHierarchy"><dt>Inheritance</dt><dd><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  <span class="icon is-small"><i class="fa fa-arrow-right"></i></span>  <span class="selflink">SmtpAddressValidator</span></dd></dl></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
               <p>Validates email addresses that will be used in the <span class="code">MAIL FROM</span> and <span class="code">RCPT TO</span> commands of an
@@ -119,8 +119,9 @@
             characters. An internationalized domain must therefore be expressed using A-labels (such as
             <span class="code">user@xn--gr-zia.example.com</span>), which are permitted. An address that would be valid if it were not
             for its non-ASCII characters is rejected with <a href="T_MimeKit_Utils_SmtpAddressError.htm">NonAscii</a>, which indicates that
-            the address requires the <span class="code">SMTPUTF8</span> extension. Such addresses can be validated using the
-            <a href="T_MimeKit_Utils_SmtpUtf8AddressValidator.htm">SmtpUtf8AddressValidator</a>.</p>
+            the address requires the <span class="code">SMTPUTF8</span> extension. Such addresses can be checked using
+            <a href="T_MimeKit_Utils_SmtpUtf8AddressValidator.htm">SmtpUtf8AddressValidator</a>, which also applies additional restrictions intended for
+            message-header addresses and can reject addresses that SMTPUTF8 itself permits.</p>
               <p>The length limits defined in rfc5321 are only enforced when
             <a href="T_MimeKit_Utils_SmtpAddressValidationOptions.htm">EnforceLengthLimits</a> is specified.</p>
             </div>
@@ -129,7 +130,7 @@
               <table id="MethodList" class="table is-hoverable">
                 <tr>
                   <td>
-                    <a href="M_MimeKit_Utils_SmtpAddressValidator_IsValid_1.htm">IsValid(MailboxAddress)</a>
+                    <a href="M_MimeKit_Utils_SmtpAddressValidator_IsValid.htm">IsValid(MailboxAddress)</a>
                   </td>
                   <td>
             Check whether a mailbox address is a valid SMTP address.
@@ -137,7 +138,7 @@
                 </tr>
                 <tr>
                   <td>
-                    <a href="M_MimeKit_Utils_SmtpAddressValidator_IsValid_3.htm">IsValid(String)</a>
+                    <a href="M_MimeKit_Utils_SmtpAddressValidator_IsValid_2.htm">IsValid(String)</a>
                   </td>
                   <td>
             Check whether an address is a valid SMTP address.
@@ -145,7 +146,7 @@
                 </tr>
                 <tr>
                   <td>
-                    <a href="M_MimeKit_Utils_SmtpAddressValidator_IsValid.htm">IsValid(MailboxAddress, SmtpAddressValidationOptions)</a>
+                    <a href="M_MimeKit_Utils_SmtpAddressValidator_IsValid_1.htm">IsValid(MailboxAddress, SmtpAddressValidationOptions)</a>
                   </td>
                   <td>
             Check whether a mailbox address is a valid SMTP address.
@@ -153,7 +154,7 @@
                 </tr>
                 <tr>
                   <td>
-                    <a href="M_MimeKit_Utils_SmtpAddressValidator_IsValid_2.htm">IsValid(String, SmtpAddressValidationOptions)</a>
+                    <a href="M_MimeKit_Utils_SmtpAddressValidator_IsValid_3.htm">IsValid(String, SmtpAddressValidationOptions)</a>
                   </td>
                   <td>
             Check whether an address is a valid SMTP address.

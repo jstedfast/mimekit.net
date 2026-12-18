@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -30,7 +30,7 @@
     <meta name="container" content="MimeKit.Cryptography" />
     <meta name="guid" content="T_MimeKit_Cryptography_ArcHeaderValidationResult" />
     <meta name="Description" content="An ARC header validation result." />
-    <meta name="tocParentId" content="1226" />
+    <meta name="tocParentId" content="1229" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -109,7 +109,7 @@
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit_Cryptography.htm">MimeKit.Cryptography</a><br /><strong>Assembly:</strong> MimeKit.Cryptography (in MimeKit.Cryptography.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">class</span> <span class="identifier">ArcHeaderValidationResult</span></code></pre></div></div><dl class="inheritanceHierarchy"><dt>Inheritance</dt><dd><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  <span class="icon is-small"><i class="fa fa-arrow-right"></i></span>  <span class="selflink">ArcHeaderValidationResult</span></dd></dl></div>
+              <strong>Namespace:</strong> <a href="N_MimeKit_Cryptography.htm">MimeKit.Cryptography</a><br /><strong>Assembly:</strong> MimeKit.Cryptography (in MimeKit.Cryptography.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">class</span> <span class="identifier">ArcHeaderValidationResult</span></code></pre></div></div><dl class="inheritanceHierarchy"><dt>Inheritance</dt><dd><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  <span class="icon is-small"><i class="fa fa-arrow-right"></i></span>  <span class="selflink">ArcHeaderValidationResult</span></dd></dl></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
             Represents an ARC header and its signature validation result.
@@ -289,6 +289,14 @@ namespace ArcVerifierExample
               <table id="PropertyList" class="table is-hoverable">
                 <tr>
                   <td>
+                    <a href="P_MimeKit_Cryptography_ArcHeaderValidationResult_CreationTimestamp.htm">CreationTimestamp</a>
+                  </td>
+                  <td>
+            Get the signature creation time in UTC.
+            </td>
+                </tr>
+                <tr>
+                  <td>
                     <a href="P_MimeKit_Cryptography_ArcHeaderValidationResult_Exception.htm">Exception</a>
                   </td>
                   <td>
@@ -297,10 +305,26 @@ namespace ArcVerifierExample
                 </tr>
                 <tr>
                   <td>
+                    <a href="P_MimeKit_Cryptography_ArcHeaderValidationResult_ExpirationTimestamp.htm">ExpirationTimestamp</a>
+                  </td>
+                  <td>
+            Get the message signature expiration time in UTC.
+            </td>
+                </tr>
+                <tr>
+                  <td>
                     <a href="P_MimeKit_Cryptography_ArcHeaderValidationResult_Header.htm">Header</a>
                   </td>
                   <td>
             Get the ARC header.
+            </td>
+                </tr>
+                <tr>
+                  <td>
+                    <a href="P_MimeKit_Cryptography_ArcHeaderValidationResult_IsExpired.htm">IsExpired</a>
+                  </td>
+                  <td>
+            Get whether the message signature had expired at verification time.
             </td>
                 </tr>
                 <tr>

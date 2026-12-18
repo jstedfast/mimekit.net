@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -30,7 +30,7 @@
     <meta name="container" content="MimeKit.Utils" />
     <meta name="guid" content="T_MimeKit_Utils_SmtpUtf8AddressValidator" />
     <meta name="Description" content="A validator for internationalized (SMTPUTF8) email addresses." />
-    <meta name="tocParentId" content="1974" />
+    <meta name="tocParentId" content="2017" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -109,14 +109,18 @@
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit_Utils.htm">MimeKit.Utils</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">static</span> <span class="keyword">class</span> <span class="identifier">SmtpUtf8AddressValidator</span></code></pre></div></div><dl class="inheritanceHierarchy"><dt>Inheritance</dt><dd><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  <span class="icon is-small"><i class="fa fa-arrow-right"></i></span>  <span class="selflink">SmtpUtf8AddressValidator</span></dd></dl></div>
+              <strong>Namespace:</strong> <a href="N_MimeKit_Utils.htm">MimeKit.Utils</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">static</span> <span class="keyword">class</span> <span class="identifier">SmtpUtf8AddressValidator</span></code></pre></div></div><dl class="inheritanceHierarchy"><dt>Inheritance</dt><dd><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  <span class="icon is-small"><i class="fa fa-arrow-right"></i></span>  <span class="selflink">SmtpUtf8AddressValidator</span></dd></dl></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
-              <p>Validates email addresses according to the rules defined in
+              <p>Validates SMTP mailbox syntax and applies the additional address restrictions in
             <a href="https://datatracker.ietf.org/doc/draft-ietf-mailmaint-smtputf8-syntax/">draft-ietf-mailmaint-smtputf8-syntax</a>,
-            which restricts the code points that may be used in an internationalized email address in order to
-            prevent addresses that render identically to (or deceptively similar to) other addresses.</p>
-              <p>An address is valid if and only if:</p>
+            which aims to reduce the risk of confusing or deceptive rendering of internationalized email addresses.</p>
+              <p>The draft's restrictions apply to addresses generated in message headers, not to SMTP envelope
+            addresses in general. In particular,
+            <a href="https://www.rfc-editor.org/rfc/rfc6531#section-3.2">rfc6531</a> permits domain names in
+            <span class="code">MAIL FROM</span> and <span class="code">RCPT TO</span> addresses to use either A-labels or U-labels. Rejection by this
+            validator does not necessarily mean that an address is invalid for an SMTPUTF8 transaction.</p>
+              <p>With the default options, an address is valid if and only if:</p>
               <ol>
                 <li>It matches the <span class="code">Mailbox</span> syntax defined in
             <a href="https://www.rfc-editor.org/rfc/rfc5321#section-4.1.2">rfc5321</a> as extended by
@@ -133,17 +137,23 @@
             and <span class="code">Katakana</span> count as a single script (as used in Japanese), as do <span class="code">Han</span> and <span class="code">Hangul</span>,
             and <span class="code">Han</span> and <span class="code">Bopomofo</span>.</li>
               </ol>
+              <p>For U+00B7 MIDDLE DOT, this validator accepts either lowercase <span class="code">l</span> or uppercase <span class="code">L</span>
+            on each side. This is an adaptation of the lowercase-only rule in rfc5892 Appendix A.3 for email
+            addresses, which are not case-folded. For example, <span class="code">cel·la@example.com</span> and
+            <span class="code">CEL·LA@example.com</span> are both accepted.</p>
               <p>The length limits
             defined in rfc5321 are only enforced when <a href="T_MimeKit_Utils_SmtpUtf8AddressValidationOptions.htm">EnforceLengthLimits</a>
             is specified.</p>
+              <p>Validation does not modify or normalize the supplied address. The draft does not require receivers
+            to reject, alter or normalize nonconforming addresses in received or stored messages. Applications can
+            use this validator to check addresses before generating message headers or to warn users when displaying
+            existing addresses; parsing and serialization do not automatically enforce these restrictions.</p>
               <p>This validator has two primary uses:</p>
               <ul>
-                <li>Validating addresses that will be used in their internationalized (UTF-8) form, such as the
-            addresses in the <span class="code">MAIL FROM</span> and <span class="code">RCPT TO</span> commands of an SMTP transaction that uses the
-            <span class="code">SMTPUTF8</span> extension, or addresses that are being created or registered. SMTPUTF8 addresses must
-            use U-labels, so by default an IDN-encoded domain such as <span class="code">user@xn--gr-zia.example.com</span> is
-            rejected (even though it is the correct way to express an internationalized domain in a context that
-            only supports ASCII).</li>
+                <li>Validating addresses for use in internationalized message headers, or applying the same restrictions
+            when creating or registering addresses. By default, an IDN-encoded domain such as
+            <span class="code">user@xn--gr-zia.example.com</span> is rejected because the draft prohibits A-labels, not because
+            the <span class="code">SMTPUTF8</span> extension prohibits them.</li>
                 <li>Detecting addresses that may be an attempt to spoof another address, such as addresses that
             mix scripts or that contain invisible or otherwise problematic code points, so that an application
             can warn the user. For this purpose, use <a href="T_MimeKit_Utils_SmtpUtf8AddressValidationOptions.htm">DecodeIdn</a> so
@@ -157,7 +167,7 @@
               <table id="MethodList" class="table is-hoverable">
                 <tr>
                   <td>
-                    <a href="M_MimeKit_Utils_SmtpUtf8AddressValidator_IsValid_1.htm">IsValid(MailboxAddress)</a>
+                    <a href="M_MimeKit_Utils_SmtpUtf8AddressValidator_IsValid.htm">IsValid(MailboxAddress)</a>
                   </td>
                   <td>
             Check whether a mailbox address is a valid SMTPUTF8 address.
@@ -165,7 +175,7 @@
                 </tr>
                 <tr>
                   <td>
-                    <a href="M_MimeKit_Utils_SmtpUtf8AddressValidator_IsValid_3.htm">IsValid(String)</a>
+                    <a href="M_MimeKit_Utils_SmtpUtf8AddressValidator_IsValid_2.htm">IsValid(String)</a>
                   </td>
                   <td>
             Check whether an address is a valid SMTPUTF8 address.
@@ -173,7 +183,7 @@
                 </tr>
                 <tr>
                   <td>
-                    <a href="M_MimeKit_Utils_SmtpUtf8AddressValidator_IsValid.htm">IsValid(MailboxAddress, SmtpUtf8AddressValidationOptions)</a>
+                    <a href="M_MimeKit_Utils_SmtpUtf8AddressValidator_IsValid_1.htm">IsValid(MailboxAddress, SmtpUtf8AddressValidationOptions)</a>
                   </td>
                   <td>
             Check whether a mailbox address is a valid SMTPUTF8 address.
@@ -181,7 +191,7 @@
                 </tr>
                 <tr>
                   <td>
-                    <a href="M_MimeKit_Utils_SmtpUtf8AddressValidator_IsValid_2.htm">IsValid(String, SmtpUtf8AddressValidationOptions)</a>
+                    <a href="M_MimeKit_Utils_SmtpUtf8AddressValidator_IsValid_3.htm">IsValid(String, SmtpUtf8AddressValidationOptions)</a>
                   </td>
                   <td>
             Check whether an address is a valid SMTPUTF8 address.

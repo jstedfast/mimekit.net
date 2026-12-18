@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>Rfc2047.DecodePhrase(Byte[]) Method</title>
-    <meta name="Title" content="DecodePhrase(Byte[])" />
-    <meta name="Help.Id" content="M:MimeKit.Utils.Rfc2047.DecodePhrase(System.Byte[])" />
+    <title>Rfc2047.DecodePhrase(Byte[], Int32, Int32) Method</title>
+    <meta name="Title" content="DecodePhrase(Byte[], Int32, Int32)" />
+    <meta name="Help.Id" content="M:MimeKit.Utils.Rfc2047.DecodePhrase(System.Byte[],System.Int32,System.Int32)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MimeKit.Utils" />
     <meta name="guid" content="M_MimeKit_Utils_Rfc2047_DecodePhrase_3" />
     <meta name="Description" content="Decode a phrase." />
-    <meta name="tocParentId" content="1988" />
+    <meta name="tocParentId" content="2031" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,28 +103,40 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Rfc<wbr />2047<span id="LSTC2FFB061_0" data-languageSpecificText="cpp=::|nu=."></span>Decode<wbr />Phrase(<span id="LSTC2FFB061_1" data-languageSpecificText="cpp=array&lt;"></span>Byte<span id="LSTC2FFB061_2" data-languageSpecificText="cpp=&gt;|vb=()|nu=[]"></span>) Method</h1>
+            <h1>Rfc<wbr />2047<span id="LST4A8CEDDE_0" data-languageSpecificText="cpp=::|nu=."></span>Decode<wbr />Phrase(<span id="LST4A8CEDDE_1" data-languageSpecificText="cpp=array&lt;"></span>Byte<span id="LST4A8CEDDE_2" data-languageSpecificText="cpp=&gt;|vb=()|nu=[]"></span>, Int<wbr />32, Int<wbr />32) Method</h1>
             <div class="summary">
             Decode a phrase.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit_Utils.htm">MimeKit.Utils</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">static</span> <span class="identifier">string</span> <span class="identifier">DecodePhrase</span>(
-	<span class="identifier">byte</span>[] <span class="parameter">phrase</span>
-)</code></pre></div></div><h4 class="quickLinkHeader">Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">phrase</span>  <span id="LSTC2FFB061_3" data-languageSpecificText="cpp=array&lt;"></span><a href="https://learn.microsoft.com/dotnet/api/system.byte" target="_blank" rel="noopener noreferrer">Byte</a><span id="LSTC2FFB061_4" data-languageSpecificText="cpp=&gt;|vb=()|nu=[]"></span></dt><dd>The phrase to decode.</dd></dl><h4 class="quickLinkHeader">Return Value</h4><a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a><br />The decoded phrase.</div>
+              <strong>Namespace:</strong> <a href="N_MimeKit_Utils.htm">MimeKit.Utils</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">static</span> <span class="identifier">string</span> <span class="identifier">DecodePhrase</span>(
+	<span class="identifier">byte</span>[] <span class="parameter">phrase</span>,
+	<span class="identifier">int</span> <span class="parameter">startIndex</span>,
+	<span class="identifier">int</span> <span class="parameter">count</span>
+)</code></pre></div></div><h4 class="quickLinkHeader">Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">phrase</span>  <span id="LST4A8CEDDE_3" data-languageSpecificText="cpp=array&lt;"></span><a href="https://learn.microsoft.com/dotnet/api/system.byte" target="_blank" rel="noopener noreferrer">Byte</a><span id="LST4A8CEDDE_4" data-languageSpecificText="cpp=&gt;|vb=()|nu=[]"></span></dt><dd>The phrase to decode.</dd><dt class="has-text-weight-normal"><span class="parameter">startIndex</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>The starting index.</dd><dt class="has-text-weight-normal"><span class="parameter">count</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>The number of bytes to decode.</dd></dl><h4 class="quickLinkHeader">Return Value</h4><a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a><br />The decoded phrase.</div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
-            Decodes the phrase(s) within the specified buffer using the default parser options.
+            Decodes the phrase(s) starting at the given index and spanning across
+            the specified number of bytes using the default parser options.
             </div>
             <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDECSection">
+            <div id="IDGCSection">
               <table class="table is-hoverable">
                 <tr>
                   <td>
                     <a href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a>
                   </td>
                   <td>
-                    <span class="parameter">phrase</span> is <span class="keyword"><span id="LSTC2FFB061_5" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
+                    <span class="parameter">phrase</span> is <span class="keyword"><span id="LST4A8CEDDE_5" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
+            </td>
+                </tr>
+                <tr>
+                  <td>
+                    <a href="https://learn.microsoft.com/dotnet/api/system.argumentoutofrangeexception" target="_blank" rel="noopener noreferrer">ArgumentOutOfRangeException</a>
+                  </td>
+                  <td>
+                    <span class="parameter">startIndex</span> and <span class="parameter">count</span> do not specify
+            a valid range in the byte array.
             </td>
                 </tr>
               </table>

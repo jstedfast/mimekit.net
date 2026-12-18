@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>DefaultSecureMimeContext(String, String, SecureRandom) Constructor</title>
-    <meta name="Title" content="DefaultSecureMimeContext(String, String, SecureRandom)" />
-    <meta name="Help.Id" content="M:MimeKit.Cryptography.DefaultSecureMimeContext.#ctor(System.String,System.String,Org.BouncyCastle.Security.SecureRandom)" />
+    <title>DefaultSecureMimeContext(String, SecureRandom) Constructor</title>
+    <meta name="Title" content="DefaultSecureMimeContext(String, SecureRandom)" />
+    <meta name="Help.Id" content="M:MimeKit.Cryptography.DefaultSecureMimeContext.#ctor(System.String,Org.BouncyCastle.Security.SecureRandom)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MimeKit.Cryptography" />
     <meta name="guid" content="M_MimeKit_Cryptography_DefaultSecureMimeContext__ctor_4" />
     <meta name="Description" content="Initialize a new instance of the class." />
-    <meta name="tocParentId" content="1317" />
+    <meta name="tocParentId" content="1354" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,25 +103,23 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Default<wbr />Secure<wbr />Mime<wbr />Context(String, String, SecureRandom) Constructor</h1>
+            <h1>Default<wbr />Secure<wbr />Mime<wbr />Context(String, SecureRandom) Constructor</h1>
             <div class="summary">
             Initialize a new instance of the <a href="T_MimeKit_Cryptography_DefaultSecureMimeContext.htm">DefaultSecureMimeContext</a> class.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit_Cryptography.htm">MimeKit.Cryptography</a><br /><strong>Assembly:</strong> MimeKit.Cryptography (in MimeKit.Cryptography.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">DefaultSecureMimeContext</span>(
-	<span class="identifier">string</span> <span class="parameter">fileName</span>,
+              <strong>Namespace:</strong> <a href="N_MimeKit_Cryptography.htm">MimeKit.Cryptography</a><br /><strong>Assembly:</strong> MimeKit.Cryptography (in MimeKit.Cryptography.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">DefaultSecureMimeContext</span>(
 	<span class="identifier">string</span> <span class="parameter">password</span>,
 	<span class="identifier">SecureRandom</span> <span class="parameter">random</span>
-)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">fileName</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The path to the SQLite database.</dd><dt class="has-text-weight-normal"><span class="parameter">password</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The password used for encrypting and decrypting the private keys.</dd><dt class="has-text-weight-normal"><span class="parameter">random</span>  <span class="noLink">SecureRandom</span></dt><dd>A secure pseudo-random number generator.</dd></dl></div>
+)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">password</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The password used for encrypting and decrypting the private keys.</dd><dt class="has-text-weight-normal"><span class="parameter">random</span>  <span class="noLink">SecureRandom</span></dt><dd>A secure pseudo-random number generator.</dd></dl></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
-              <p>Allows the program to specify its own location for the SQLite database. If the file does not exist,
-            it will be created and the necessary tables and indexes will be constructed.</p>
+              <p>Allows the program to specify its own password for the default database.</p>
               <p>Requires linking with Mono.Data.Sqlite.</p>
             </div>
             <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDFCSection">
+            <div id="IDECSection">
               <table class="table is-hoverable">
                 <tr>
                   <td>
@@ -129,26 +127,15 @@
                   </td>
                   <td>
                     <p>
-                      <span class="parameter">fileName</span> is <span class="keyword"><span id="LST47D726CE_0" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
+                      <span class="parameter">password</span> is <span class="keyword"><span id="LSTAA3B798C_0" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
                     <p>-or-</p>
                     <p>
-                      <span class="parameter">password</span> is <span class="keyword"><span id="LST47D726CE_1" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
-                    <p>-or-</p>
-                    <p>
-                      <span class="parameter">random</span> is <span class="keyword"><span id="LST47D726CE_2" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
+                      <span class="parameter">random</span> is <span class="keyword"><span id="LSTAA3B798C_1" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
                   </td>
                 </tr>
                 <tr>
                   <td>
-                    <a href="https://learn.microsoft.com/dotnet/api/system.argumentexception" target="_blank" rel="noopener noreferrer">ArgumentException</a>
-                  </td>
-                  <td>
-            The specified file path is empty.
-            </td>
-                </tr>
-                <tr>
-                  <td>
-                    <a href="https://learn.microsoft.com/dotnet/api/system.notsupportedexception" target="_blank" rel="noopener noreferrer">NotSupportedException</a>
+                    <a href="https://learn.microsoft.com/dotnet/api/system.notimplementedexception" target="_blank" rel="noopener noreferrer">NotImplementedException</a>
                   </td>
                   <td>
             Mono.Data.Sqlite is not available.
@@ -159,7 +146,7 @@
                     <a href="https://learn.microsoft.com/dotnet/api/system.unauthorizedaccessexception" target="_blank" rel="noopener noreferrer">UnauthorizedAccessException</a>
                   </td>
                   <td>
-            The user does not have access to read the specified file.
+            The user does not have access to read the database at the default location.
             </td>
                 </tr>
                 <tr>
@@ -167,7 +154,7 @@
                     <a href="https://learn.microsoft.com/dotnet/api/system.io.ioexception" target="_blank" rel="noopener noreferrer">IOException</a>
                   </td>
                   <td>
-            An error occurred reading the file.
+            An error occurred reading the database at the default location.
             </td>
                 </tr>
               </table>

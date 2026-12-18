@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -30,7 +30,7 @@
     <meta name="container" content="MimeKit.Utils" />
     <meta name="guid" content="T_MimeKit_Utils_SmtpUtf8AddressValidationOptions" />
     <meta name="Description" content="Options for SMTPUTF8 address validation." />
-    <meta name="tocParentId" content="1974" />
+    <meta name="tocParentId" content="2017" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -109,7 +109,7 @@
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit_Utils.htm">MimeKit.Utils</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs">[<span class="identifier">FlagsAttribute</span>]
+              <strong>Namespace:</strong> <a href="N_MimeKit_Utils.htm">MimeKit.Utils</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs">[<span class="identifier">FlagsAttribute</span>]
 <span class="keyword">public</span> <span class="keyword">enum</span> <span class="identifier">SmtpUtf8AddressValidationOptions</span></code></pre></div></div></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
@@ -122,8 +122,9 @@
                   <td>None</td>
                   <td>0</td>
                   <td>
-            Validate the address exactly as written. A domain label that is an A-label (i.e. begins with
-            <span class="code">xn--</span>) is rejected with <a href="T_MimeKit_Utils_SmtpUtf8AddressError.htm">ALabel</a>.
+            Validate the address exactly as written. An atom in the local-part or a domain label that begins with
+            <span class="code">xn--</span> is rejected with <a href="T_MimeKit_Utils_SmtpUtf8AddressError.htm">ALabel</a> under the draft's header-address
+            restrictions, even though SMTP permits A-labels in domain names.
             </td>
                 </tr>
                 <tr>
@@ -131,9 +132,12 @@
                   <td>1</td>
                   <td>
                     <p>Decode each A-label in the domain into its Unicode form (U-label) before validating the address.</p>
-                    <p>The decoded domain is subject to all of the code point, contextual and script rules, which makes
+                    <p>The decoded domain is subject to all of the code point, contextual, normalization and script rules, which makes
             this option useful for checking whether an address that will be displayed to a user (in its decoded
             form) might be an attempt to spoof another address.</p>
+                    <p>Decoding is only performed for validation; the supplied string or <a href="T_MimeKit_MailboxAddress.htm">MailboxAddress</a>
+            is not modified. Success validates the decoded form, not the original A-label form for use in message headers
+            under the draft's restrictions.</p>
                     <p>A-labels are decoded using MimeKit's own implementation of the Punycode algorithm described in
             <a href="https://www.rfc-editor.org/rfc/rfc3492">rfc3492</a> rather than
             <a href="https://learn.microsoft.com/dotnet/api/system.globalization.idnmapping" target="_blank" rel="noopener noreferrer">IdnMapping</a>, so the results are the same on every platform and

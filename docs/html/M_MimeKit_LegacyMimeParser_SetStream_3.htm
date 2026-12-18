@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>LegacyMimeParser.SetStream(Stream, MimeFormat) Method</title>
-    <meta name="Title" content="SetStream(Stream, MimeFormat)" />
-    <meta name="Help.Id" content="M:MimeKit.LegacyMimeParser.SetStream(System.IO.Stream,MimeKit.MimeFormat)" />
+    <title>LegacyMimeParser.SetStream(Stream, MimeFormat, Boolean) Method</title>
+    <meta name="Title" content="SetStream(Stream, MimeFormat, Boolean)" />
+    <meta name="Help.Id" content="M:MimeKit.LegacyMimeParser.SetStream(System.IO.Stream,MimeKit.MimeFormat,System.Boolean)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MimeKit" />
     <meta name="guid" content="M_MimeKit_LegacyMimeParser_SetStream_3" />
     <meta name="Description" content="Set the stream to parse." />
-    <meta name="tocParentId" content="1053" />
+    <meta name="tocParentId" content="1056" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,29 +103,37 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Legacy<wbr />Mime<wbr />Parser<span id="LST6DCE573F_0" data-languageSpecificText="cpp=::|nu=."></span>Set<wbr />Stream(Stream, Mime<wbr />Format) Method</h1>
+            <h1>Legacy<wbr />Mime<wbr />Parser<span id="LSTAA9333F0_0" data-languageSpecificText="cpp=::|nu=."></span>Set<wbr />Stream(Stream, Mime<wbr />Format, Boolean) Method</h1>
             <div class="summary">
             Set the stream to parse.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit.htm">MimeKit</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">void</span> <span class="identifier">SetStream</span>(
+              <strong>Namespace:</strong> <a href="N_MimeKit.htm">MimeKit</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">void</span> <span class="identifier">SetStream</span>(
 	<span class="identifier">Stream</span> <span class="parameter">stream</span>,
-	<span class="identifier">MimeFormat</span> <span class="parameter">format</span> = <span class="identifier">MimeFormat</span>.Entity
-)</code></pre></div></div><h4 class="quickLinkHeader">Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">stream</span>  <a href="https://learn.microsoft.com/dotnet/api/system.io.stream" target="_blank" rel="noopener noreferrer">Stream</a></dt><dd>The stream to parse.</dd><dt class="has-text-weight-normal"><span class="parameter">format</span>  <a href="T_MimeKit_MimeFormat.htm">MimeFormat</a>  (Optional)</dt><dd>The format of the stream.</dd></dl><h4 class="quickLinkHeader">Implements</h4><a href="M_MimeKit_IMimeParser_SetStream_2.htm">IMimeParser<span id="LST6DCE573F_1" data-languageSpecificText="cs=.|vb=.|cpp=::|nu=.|fs=."></span>SetStream(Stream, MimeFormat)</a><br /></div>
+	<span class="identifier">MimeFormat</span> <span class="parameter">format</span>,
+	<span class="identifier">bool</span> <span class="parameter">persistent</span>
+)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">stream</span>  <a href="https://learn.microsoft.com/dotnet/api/system.io.stream" target="_blank" rel="noopener noreferrer">Stream</a></dt><dd>The stream to parse.</dd><dt class="has-text-weight-normal"><span class="parameter">format</span>  <a href="T_MimeKit_MimeFormat.htm">MimeFormat</a></dt><dd>The format of the stream.</dd><dt class="has-text-weight-normal"><span class="parameter">persistent</span>  <a href="https://learn.microsoft.com/dotnet/api/system.boolean" target="_blank" rel="noopener noreferrer">Boolean</a></dt><dd><span class="keyword"><span id="LSTAA9333F0_1" data-languageSpecificText="vb=True|nu=true"></span></span> if the stream is persistent; otherwise, <span class="keyword"><span id="LSTAA9333F0_2" data-languageSpecificText="vb=False|nu=false"></span></span>.</dd></dl></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
-            Sets the stream to parse.
+              <p>Sets the stream to parse.</p>
+              <p>If <span class="parameter">persistent</span> is <span class="keyword"><span id="LSTAA9333F0_3" data-languageSpecificText="vb=True|nu=true"></span></span> and <span class="parameter">stream</span> is seekable, then
+            the <a href="T_MimeKit_LegacyMimeParser.htm">LegacyMimeParser</a> will not copy the content of <a href="T_MimeKit_MimePart.htm">MimePart</a>s into memory. Instead,
+            it will use a <a href="T_MimeKit_IO_BoundedStream.htm">BoundedStream</a> to reference a substream of <span class="parameter">stream</span>.
+            This has the potential to not only save memory usage, but also improve <a href="T_MimeKit_LegacyMimeParser.htm">LegacyMimeParser</a>
+            performance.</p>
+              <p>It should be noted, however, that disposing <span class="parameter">stream</span> will make it impossible
+            for <a href="T_MimeKit_MimeContent.htm">MimeContent</a> to read the content.</p>
             </div>
             <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDECSection">
+            <div id="IDFCSection">
               <table class="table is-hoverable">
                 <tr>
                   <td>
                     <a href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a>
                   </td>
                   <td>
-                    <span class="parameter">stream</span> is <span class="keyword"><span id="LST6DCE573F_2" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
+                    <span class="parameter">stream</span> is <span class="keyword"><span id="LSTAA9333F0_4" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
             </td>
                 </tr>
               </table>
@@ -152,14 +160,6 @@
               <ul id="InThisArticleMenu" class="menu-list">
                 <li>
                   <a class="quickLink">Definition</a>
-                  <ul class="menu">
-                    <li>
-                      <a class="quickLink">Parameters</a>
-                    </li>
-                    <li>
-                      <a class="quickLink">Implements</a>
-                    </li>
-                  </ul>
                 </li>
                 <li>
                   <a class="quickLink">Remarks</a>

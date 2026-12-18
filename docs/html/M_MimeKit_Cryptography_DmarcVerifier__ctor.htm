@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>DmarcVerifier(IDnsResolver, DkimVerifier) Constructor</title>
-    <meta name="Title" content="DmarcVerifier(IDnsResolver, DkimVerifier)" />
-    <meta name="Help.Id" content="M:MimeKit.Cryptography.DmarcVerifier.#ctor(MimeKit.Cryptography.IDnsResolver,MimeKit.Cryptography.DkimVerifier)" />
+    <title>DmarcVerifier(IDnsResolver) Constructor</title>
+    <meta name="Title" content="DmarcVerifier(IDnsResolver)" />
+    <meta name="Help.Id" content="M:MimeKit.Cryptography.DmarcVerifier.#ctor(MimeKit.Cryptography.IDnsResolver)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MimeKit.Cryptography" />
     <meta name="guid" content="M_MimeKit_Cryptography_DmarcVerifier__ctor" />
     <meta name="Description" content="Initialize a new instance of the class." />
-    <meta name="tocParentId" content="1354" />
+    <meta name="tocParentId" content="1391" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,35 +103,30 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Dmarc<wbr />Verifier(IDns<wbr />Resolver, Dkim<wbr />Verifier) Constructor</h1>
+            <h1>Dmarc<wbr />Verifier(IDns<wbr />Resolver) Constructor</h1>
             <div class="summary">
             Initialize a new instance of the <a href="T_MimeKit_Cryptography_DmarcVerifier.htm">DmarcVerifier</a> class.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit_Cryptography.htm">MimeKit.Cryptography</a><br /><strong>Assembly:</strong> MimeKit.Cryptography (in MimeKit.Cryptography.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">DmarcVerifier</span>(
-	<span class="identifier">IDnsResolver</span> <span class="parameter">resolver</span>,
-	<span class="identifier">DkimVerifier</span> <span class="parameter">dkimVerifier</span>
-)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">resolver</span>  <a href="T_MimeKit_Cryptography_IDnsResolver.htm">IDnsResolver</a></dt><dd>The DNS resolver.</dd><dt class="has-text-weight-normal"><span class="parameter">dkimVerifier</span>  <a href="T_MimeKit_Cryptography_DkimVerifier.htm">DkimVerifier</a></dt><dd>The DKIM verifier.</dd></dl></div>
+              <strong>Namespace:</strong> <a href="N_MimeKit_Cryptography.htm">MimeKit.Cryptography</a><br /><strong>Assembly:</strong> MimeKit.Cryptography (in MimeKit.Cryptography.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">DmarcVerifier</span>(
+	<span class="identifier">IDnsResolver</span> <span class="parameter">resolver</span>
+)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">resolver</span>  <a href="T_MimeKit_Cryptography_IDnsResolver.htm">IDnsResolver</a></dt><dd>The DNS resolver.</dd></dl></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
-            Creates a new <a href="T_MimeKit_Cryptography_DmarcVerifier.htm">DmarcVerifier</a> that uses the specified <a href="T_MimeKit_Cryptography_DkimVerifier.htm">DkimVerifier</a>
-            to verify DKIM signatures.
+            Creates a new <a href="T_MimeKit_Cryptography_DmarcVerifier.htm">DmarcVerifier</a> that uses a new <a href="T_MimeKit_Cryptography_DkimVerifier.htm">DkimVerifier</a> with
+            default settings to verify DKIM signatures.
             </div>
             <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDECSection">
+            <div id="IDDCSection">
               <table class="table is-hoverable">
                 <tr>
                   <td>
                     <a href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a>
                   </td>
                   <td>
-                    <p>
-                      <span class="parameter">resolver</span> is <span class="keyword"><span id="LSTD1B17162_0" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
-                    <p>-or-</p>
-                    <p>
-                      <span class="parameter">dkimVerifier</span> is <span class="keyword"><span id="LSTD1B17162_1" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
-                  </td>
+                    <span class="parameter">resolver</span> is <span class="keyword"><span id="LSTDB6650D0_0" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
+            </td>
                 </tr>
               </table>
             </div>

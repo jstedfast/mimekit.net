@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>MimeComplianceIssue.GetSeverity(MimeComplianceViolation, MimeComplianceContext) Method</title>
-    <meta name="Title" content="GetSeverity(MimeComplianceViolation, MimeComplianceContext)" />
-    <meta name="Help.Id" content="M:MimeKit.MimeComplianceIssue.GetSeverity(MimeKit.MimeComplianceViolation,MimeKit.MimeComplianceContext)" />
+    <title>MimeComplianceIssue.GetSeverity(MimeComplianceViolation) Method</title>
+    <meta name="Title" content="GetSeverity(MimeComplianceViolation)" />
+    <meta name="Help.Id" content="M:MimeKit.MimeComplianceIssue.GetSeverity(MimeKit.MimeComplianceViolation)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MimeKit" />
     <meta name="guid" content="M_MimeKit_MimeComplianceIssue_GetSeverity_1" />
-    <meta name="Description" content="Get the severity of a MIME compliance violation in a particular context." />
-    <meta name="tocParentId" content="1098" />
+    <meta name="Description" content="Get the severity of a MIME compliance violation." />
+    <meta name="tocParentId" content="1101" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,40 +103,33 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Mime<wbr />Compliance<wbr />Issue<span id="LST88EF557F_0" data-languageSpecificText="cpp=::|nu=."></span>Get<wbr />Severity(Mime<wbr />Compliance<wbr />Violation, Mime<wbr />Compliance<wbr />Context) Method</h1>
+            <h1>Mime<wbr />Compliance<wbr />Issue<span id="LSTB2043C36_0" data-languageSpecificText="cpp=::|nu=."></span>Get<wbr />Severity(Mime<wbr />Compliance<wbr />Violation) Method</h1>
             <div class="summary">
-            Get the severity of a MIME compliance violation in a particular context.
+            Get the severity of a MIME compliance violation.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit.htm">MimeKit</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">static</span> <span class="identifier">MimeComplianceSeverity</span> <span class="identifier">GetSeverity</span>(
-	<span class="identifier">MimeComplianceViolation</span> <span class="parameter">violation</span>,
-	<span class="identifier">MimeComplianceContext</span> <span class="parameter">context</span>
-)</code></pre></div></div><h4 class="quickLinkHeader">Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">violation</span>  <a href="T_MimeKit_MimeComplianceViolation.htm">MimeComplianceViolation</a></dt><dd>The MIME compliance violation.</dd><dt class="has-text-weight-normal"><span class="parameter">context</span>  <a href="T_MimeKit_MimeComplianceContext.htm">MimeComplianceContext</a></dt><dd>The context that the message is being used in.</dd></dl><h4 class="quickLinkHeader">Return Value</h4><a href="T_MimeKit_MimeComplianceSeverity.htm">MimeComplianceSeverity</a><br />The severity.</div>
+              <strong>Namespace:</strong> <a href="N_MimeKit.htm">MimeKit</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">static</span> <span class="identifier">MimeComplianceSeverity</span> <span class="identifier">GetSeverity</span>(
+	<span class="identifier">MimeComplianceViolation</span> <span class="parameter">violation</span>
+)</code></pre></div></div><h4 class="quickLinkHeader">Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">violation</span>  <a href="T_MimeKit_MimeComplianceViolation.htm">MimeComplianceViolation</a></dt><dd>The MIME compliance violation.</dd></dl><h4 class="quickLinkHeader">Return Value</h4><a href="T_MimeKit_MimeComplianceSeverity.htm">MimeComplianceSeverity</a><br />The severity.</div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
-              <p>Gets how much practical harm the violation is likely to cause when the message is
-            used in the specified context.</p>
-              <p>A handful of violations are requirements of the channel that a message travels over
-            rather than of the message itself, and are therefore rated lower in
-            <a href="T_MimeKit_MimeComplianceContext.htm">Storage</a> than in
-            <a href="T_MimeKit_MimeComplianceContext.htm">Transport</a>. See <a href="T_MimeKit_MimeComplianceContext.htm">MimeComplianceContext</a> for
-            the complete list. Every other violation is rated the same in both contexts.</p>
+              <p>Gets how much practical harm the violation is likely to cause, assuming the message
+            is being transmitted over the network.</p>
+              <p>Use <a href="M_MimeKit_MimeComplianceIssue_GetSeverity_2.htm">GetSeverity(MimeComplianceViolation, MimeComplianceContext)</a> instead
+            if the message was read from a local message store, where a few violations are routine and
+            harmless.</p>
             </div>
             <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDFCSection">
+            <div id="IDECSection">
               <table class="table is-hoverable">
                 <tr>
                   <td>
                     <a href="https://learn.microsoft.com/dotnet/api/system.argumentoutofrangeexception" target="_blank" rel="noopener noreferrer">ArgumentOutOfRangeException</a>
                   </td>
                   <td>
-                    <p>
-                      <span class="parameter">violation</span> is not a valid <a href="T_MimeKit_MimeComplianceViolation.htm">MimeComplianceViolation</a>.</p>
-                    <p>-or-</p>
-                    <p>
-                      <span class="parameter">context</span> is not a valid <a href="T_MimeKit_MimeComplianceContext.htm">MimeComplianceContext</a>.</p>
-                  </td>
+                    <span class="parameter">violation</span> is not a valid <a href="T_MimeKit_MimeComplianceViolation.htm">MimeComplianceViolation</a>.
+            </td>
                 </tr>
               </table>
             </div>

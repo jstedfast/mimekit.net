@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>ParseException(String, Int32, Int32) Constructor</title>
-    <meta name="Title" content="ParseException(String, Int32, Int32)" />
-    <meta name="Help.Id" content="M:MimeKit.ParseException.#ctor(System.String,System.Int32,System.Int32)" />
+    <title>ParseException(String, Int32, Int32, Exception) Constructor</title>
+    <meta name="Title" content="ParseException(String, Int32, Int32, Exception)" />
+    <meta name="Help.Id" content="M:MimeKit.ParseException.#ctor(System.String,System.Int32,System.Int32,System.Exception)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MimeKit" />
     <meta name="guid" content="M_MimeKit_ParseException__ctor_1" />
     <meta name="Description" content="Initialize a new instance of the class." />
-    <meta name="tocParentId" content="1201" />
+    <meta name="tocParentId" content="1204" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,17 +103,18 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Parse<wbr />Exception(String, Int<wbr />32, Int<wbr />32) Constructor</h1>
+            <h1>Parse<wbr />Exception(String, Int<wbr />32, Int<wbr />32, Exception) Constructor</h1>
             <div class="summary">
             Initialize a new instance of the <a href="T_MimeKit_ParseException.htm">ParseException</a> class.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit.htm">MimeKit</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">ParseException</span>(
+              <strong>Namespace:</strong> <a href="N_MimeKit.htm">MimeKit</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">ParseException</span>(
 	<span class="identifier">string</span> <span class="parameter">message</span>,
 	<span class="identifier">int</span> <span class="parameter">tokenIndex</span>,
-	<span class="identifier">int</span> <span class="parameter">errorIndex</span>
-)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">message</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The error message.</dd><dt class="has-text-weight-normal"><span class="parameter">tokenIndex</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>The byte offset of the token.</dd><dt class="has-text-weight-normal"><span class="parameter">errorIndex</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>The byte offset of the error.</dd></dl></div>
+	<span class="identifier">int</span> <span class="parameter">errorIndex</span>,
+	<span class="identifier">Exception</span> <span class="parameter">innerException</span>
+)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">message</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The error message.</dd><dt class="has-text-weight-normal"><span class="parameter">tokenIndex</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>The byte offset of the token.</dd><dt class="has-text-weight-normal"><span class="parameter">errorIndex</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>The byte offset of the error.</dd><dt class="has-text-weight-normal"><span class="parameter">innerException</span>  <a href="https://learn.microsoft.com/dotnet/api/system.exception" target="_blank" rel="noopener noreferrer">Exception</a></dt><dd>The inner exception.</dd></dl></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
             Creates a new <a href="T_MimeKit_ParseException.htm">ParseException</a>.

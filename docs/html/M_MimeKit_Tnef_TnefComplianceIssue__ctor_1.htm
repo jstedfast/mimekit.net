@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>TnefComplianceIssue(TnefComplianceViolation, Int64) Constructor</title>
-    <meta name="Title" content="TnefComplianceIssue(TnefComplianceViolation, Int64)" />
-    <meta name="Help.Id" content="M:MimeKit.Tnef.TnefComplianceIssue.#ctor(MimeKit.Tnef.TnefComplianceViolation,System.Int64)" />
+    <title>TnefComplianceIssue(TnefComplianceViolation, Int64, Int32, TnefAttributeTag, TnefPropertyTag) Constructor</title>
+    <meta name="Title" content="TnefComplianceIssue(TnefComplianceViolation, Int64, Int32, TnefAttributeTag, TnefPropertyTag)" />
+    <meta name="Help.Id" content="M:MimeKit.Tnef.TnefComplianceIssue.#ctor(MimeKit.Tnef.TnefComplianceViolation,System.Int64,System.Int32,MimeKit.Tnef.TnefAttributeTag,MimeKit.Tnef.TnefPropertyTag)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MimeKit.Tnef" />
     <meta name="guid" content="M_MimeKit_Tnef_TnefComplianceIssue__ctor_1" />
     <meta name="Description" content="Initialize a new instance of the struct." />
-    <meta name="tocParentId" content="1893" />
+    <meta name="tocParentId" content="1936" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,31 +103,40 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Tnef<wbr />Compliance<wbr />Issue(Tnef<wbr />Compliance<wbr />Violation, Int<wbr />64) Constructor</h1>
+            <h1>Tnef<wbr />Compliance<wbr />Issue(Tnef<wbr />Compliance<wbr />Violation, Int<wbr />64, Int<wbr />32, Tnef<wbr />Attribute<wbr />Tag, Tnef<wbr />Property<wbr />Tag) Constructor</h1>
             <div class="summary">
             Initialize a new instance of the <a href="T_MimeKit_Tnef_TnefComplianceIssue.htm">TnefComplianceIssue</a> struct.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit_Tnef.htm">MimeKit.Tnef</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">TnefComplianceIssue</span>(
+              <strong>Namespace:</strong> <a href="N_MimeKit_Tnef.htm">MimeKit.Tnef</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">TnefComplianceIssue</span>(
 	<span class="identifier">TnefComplianceViolation</span> <span class="parameter">violation</span>,
-	<span class="identifier">long</span> <span class="parameter">streamOffset</span>
-)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">violation</span>  <a href="T_MimeKit_Tnef_TnefComplianceViolation.htm">TnefComplianceViolation</a></dt><dd>The specific TNEF compliance violation that occurred.</dd><dt class="has-text-weight-normal"><span class="parameter">streamOffset</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int64" target="_blank" rel="noopener noreferrer">Int64</a></dt><dd>The offset within the stream where the violation was found.</dd></dl></div>
+	<span class="identifier">long</span> <span class="parameter">streamOffset</span>,
+	<span class="identifier">int</span> <span class="parameter">depth</span>,
+	<span class="identifier">TnefAttributeTag</span> <span class="parameter">attributeTag</span>,
+	<span class="identifier">TnefPropertyTag</span> <span class="parameter">propertyTag</span>
+)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">violation</span>  <a href="T_MimeKit_Tnef_TnefComplianceViolation.htm">TnefComplianceViolation</a></dt><dd>The specific TNEF compliance violation that occurred.</dd><dt class="has-text-weight-normal"><span class="parameter">streamOffset</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int64" target="_blank" rel="noopener noreferrer">Int64</a></dt><dd>The offset within the stream where the violation was found.</dd><dt class="has-text-weight-normal"><span class="parameter">depth</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>The nesting depth of the embedded message that the violation was found in,
+            or <span class="code">0</span> for the top-level message.</dd><dt class="has-text-weight-normal"><span class="parameter">attributeTag</span>  <a href="T_MimeKit_Tnef_TnefAttributeTag.htm">TnefAttributeTag</a></dt><dd>The attribute that was being read when the violation was found, or
+            <a href="T_MimeKit_Tnef_TnefAttributeTag.htm">Null</a> if the violation was not found within an attribute.</dd><dt class="has-text-weight-normal"><span class="parameter">propertyTag</span>  <a href="T_MimeKit_Tnef_TnefPropertyTag.htm">TnefPropertyTag</a></dt><dd>The property that was being read when the violation was found, or
+            <a href="F_MimeKit_Tnef_TnefPropertyTag_Null.htm">Null</a> if the violation was not found within a property.</dd></dl></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
-            Creates a new <a href="T_MimeKit_Tnef_TnefComplianceIssue.htm">TnefComplianceIssue</a> for a violation that was detected in the
-            top-level TNEF stream outside of any attribute.
+            Creates a new <a href="T_MimeKit_Tnef_TnefComplianceIssue.htm">TnefComplianceIssue</a>.
             </div>
             <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDECSection">
+            <div id="IDHCSection">
               <table class="table is-hoverable">
                 <tr>
                   <td>
                     <a href="https://learn.microsoft.com/dotnet/api/system.argumentoutofrangeexception" target="_blank" rel="noopener noreferrer">ArgumentOutOfRangeException</a>
                   </td>
                   <td>
-                    <span class="parameter">violation</span> is not a valid <a href="T_MimeKit_Tnef_TnefComplianceViolation.htm">TnefComplianceViolation</a>.
-            </td>
+                    <p>
+                      <span class="parameter">violation</span> is not a valid <a href="T_MimeKit_Tnef_TnefComplianceViolation.htm">TnefComplianceViolation</a>.</p>
+                    <p>-or-</p>
+                    <p>
+                      <span class="parameter">depth</span> is negative.</p>
+                  </td>
                 </tr>
               </table>
             </div>

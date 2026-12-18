@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>UniqueId.Parse(String) Method</title>
-    <meta name="Title" content="Parse(String)" />
-    <meta name="Help.Id" content="M:MailKit.UniqueId.Parse(System.String)" />
+    <title>UniqueId.Parse(String, UInt32) Method</title>
+    <meta name="Title" content="Parse(String, UInt32)" />
+    <meta name="Help.Id" content="M:MailKit.UniqueId.Parse(System.String,System.UInt32)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MailKit" />
     <meta name="guid" content="M_MailKit_UniqueId_Parse_1" />
     <meta name="Description" content="Parse a unique identifier." />
-    <meta name="tocParentId" content="465" />
+    <meta name="tocParentId" content="468" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,28 +103,29 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Unique<wbr />Id<span id="LSTCC87F096_0" data-languageSpecificText="cpp=::|nu=."></span>Parse(String) Method</h1>
+            <h1>Unique<wbr />Id<span id="LST654BD230_0" data-languageSpecificText="cpp=::|nu=."></span>Parse(String, UInt<wbr />32) Method</h1>
             <div class="summary">
             Parse a unique identifier.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MailKit.htm">MailKit</a><br /><strong>Assembly:</strong> MailKit (in MailKit.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">static</span> <span class="identifier">UniqueId</span> <span class="identifier">Parse</span>(
-	<span class="identifier">string</span> <span class="parameter">token</span>
-)</code></pre></div></div><h4 class="quickLinkHeader">Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">token</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>A string containing the unique identifier.</dd></dl><h4 class="quickLinkHeader">Return Value</h4><a href="T_MailKit_UniqueId.htm">UniqueId</a><br />The unique identifier.</div>
+              <strong>Namespace:</strong> <a href="N_MailKit.htm">MailKit</a><br /><strong>Assembly:</strong> MailKit (in MailKit.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">static</span> <span class="identifier">UniqueId</span> <span class="identifier">Parse</span>(
+	<span class="identifier">string</span> <span class="parameter">token</span>,
+	<span class="identifier">uint</span> <span class="parameter">validity</span>
+)</code></pre></div></div><h4 class="quickLinkHeader">Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">token</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>A string containing the unique identifier.</dd><dt class="has-text-weight-normal"><span class="parameter">validity</span>  <a href="https://learn.microsoft.com/dotnet/api/system.uint32" target="_blank" rel="noopener noreferrer">UInt32</a></dt><dd>The UIDVALIDITY.</dd></dl><h4 class="quickLinkHeader">Return Value</h4><a href="T_MailKit_UniqueId.htm">UniqueId</a><br />The unique identifier.</div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
             Parses a unique identifier.
             </div>
             <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDECSection">
+            <div id="IDFCSection">
               <table class="table is-hoverable">
                 <tr>
                   <td>
                     <a href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a>
                   </td>
                   <td>
-                    <span class="parameter">token</span> is <span class="keyword"><span id="LSTCC87F096_1" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
+                    <span class="parameter">token</span> is <span class="keyword"><span id="LST654BD230_1" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
             </td>
                 </tr>
                 <tr>

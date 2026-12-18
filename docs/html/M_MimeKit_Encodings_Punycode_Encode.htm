@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>Punycode.Encode(String, Int32, Int32) Method</title>
-    <meta name="Title" content="Encode(String, Int32, Int32)" />
-    <meta name="Help.Id" content="M:MimeKit.Encodings.Punycode.Encode(System.String,System.Int32,System.Int32)" />
+    <title>Punycode.Encode(String) Method</title>
+    <meta name="Title" content="Encode(String)" />
+    <meta name="Help.Id" content="M:MimeKit.Encodings.Punycode.Encode(System.String)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MimeKit.Encodings" />
     <meta name="guid" content="M_MimeKit_Encodings_Punycode_Encode" />
     <meta name="Description" content="Encode a Unicode domain name, converting it to an ASCII-safe representation." />
-    <meta name="tocParentId" content="1614" />
+    <meta name="tocParentId" content="1651" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,21 +103,15 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Punycode<span id="LST1D451DA2_0" data-languageSpecificText="cpp=::|nu=."></span>Encode(String, Int<wbr />32, Int<wbr />32) Method</h1>
+            <h1>Punycode<span id="LSTB2C3B05_0" data-languageSpecificText="cpp=::|nu=."></span>Encode(String) Method</h1>
             <div class="summary">
             Encode a Unicode domain name, converting it to an ASCII-safe representation.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit_Encodings.htm">MimeKit.Encodings</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">string</span> <span class="identifier">Encode</span>(
-	<span class="identifier">string</span> <span class="parameter">unicode</span>,
-	<span class="identifier">int</span> <span class="parameter">index</span>,
-	<span class="identifier">int</span> <span class="parameter">count</span>
-)</code></pre></div></div><h4 class="quickLinkHeader">Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">unicode</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The Unicode domain name.</dd><dt class="has-text-weight-normal"><span class="parameter">index</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>A zero-based offset into <span class="parameter">unicode</span> that
-            specifies the start of the substring to convert. The conversion operation continues
-            to the end of the string.</dd><dt class="has-text-weight-normal"><span class="parameter">count</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>The number of characters to convert in the substring that starts
-            at the position specified by <span class="parameter">index</span> in the <span class="parameter">unicode</span>
-            string.</dd></dl><h4 class="quickLinkHeader">Return Value</h4><a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a><br />The ASCII-encoded domain name.<h4 class="quickLinkHeader">Implements</h4><a href="M_MimeKit_Encodings_IPunycode_Encode.htm">IPunycode<span id="LST1D451DA2_1" data-languageSpecificText="cs=.|vb=.|cpp=::|nu=.|fs=."></span>Encode(String, Int32, Int32)</a><br /></div>
+              <strong>Namespace:</strong> <a href="N_MimeKit_Encodings.htm">MimeKit.Encodings</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">string</span> <span class="identifier">Encode</span>(
+	<span class="identifier">string</span> <span class="parameter">unicode</span>
+)</code></pre></div></div><h4 class="quickLinkHeader">Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">unicode</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The Unicode domain name.</dd></dl><h4 class="quickLinkHeader">Return Value</h4><a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a><br />The ASCII-encoded domain name.<h4 class="quickLinkHeader">Implements</h4><a href="M_MimeKit_Encodings_IPunycode_Encode.htm">IPunycode<span id="LSTB2C3B05_1" data-languageSpecificText="cs=.|vb=.|cpp=::|nu=.|fs=."></span>Encode(String)</a><br /></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
             Encodes a Unicode domain name, converting it to an ASCII-safe representation

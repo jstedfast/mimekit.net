@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -30,7 +30,7 @@
     <meta name="container" content="MailKit.Search" />
     <meta name="guid" content="F_MailKit_Search_OrderBy_Arrival" />
     <meta name="Description" content="Sort results by arrival date in ascending order." />
-    <meta name="tocParentId" content="780" />
+    <meta name="tocParentId" content="783" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -109,10 +109,12 @@
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MailKit_Search.htm">MailKit.Search</a><br /><strong>Assembly:</strong> MailKit (in MailKit.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">static</span> <span class="keyword">readonly</span> <span class="identifier">OrderBy</span> <span class="identifier">Arrival</span></code></pre></div></div><h4>Field Value</h4><a href="T_MailKit_Search_OrderBy.htm">OrderBy</a></div>
+              <strong>Namespace:</strong> <a href="N_MailKit_Search.htm">MailKit.Search</a><br /><strong>Assembly:</strong> MailKit (in MailKit.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">static</span> <span class="keyword">readonly</span> <span class="identifier">OrderBy</span> <span class="identifier">Arrival</span></code></pre></div></div><h4>Field Value</h4><a href="T_MailKit_Search_OrderBy.htm">OrderBy</a></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
-            Sort results by arrival date in ascending order.
+            Uses the message's internal date, as in IMAP SORT ARRIVAL. For client-side
+            sorting, fetch <a href="T_MailKit_MessageSummaryItems.htm">InternalDate</a>. To sort by
+            position in the folder instead, use <a href="F_MailKit_Search_OrderBy_Index.htm">Index</a>.
             </div>
             <h2 class="quickLinkHeader">See Also</h2>
             <div id="seeAlsoSection">

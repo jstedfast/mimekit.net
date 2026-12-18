@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>SqliteCertificateDatabase(String, String, SecureRandom) Constructor</title>
-    <meta name="Title" content="SqliteCertificateDatabase(String, String, SecureRandom)" />
-    <meta name="Help.Id" content="M:MimeKit.Cryptography.SqliteCertificateDatabase.#ctor(System.String,System.String,Org.BouncyCastle.Security.SecureRandom)" />
+    <title>SqliteCertificateDatabase(String, String) Constructor</title>
+    <meta name="Title" content="SqliteCertificateDatabase(String, String)" />
+    <meta name="Help.Id" content="M:MimeKit.Cryptography.SqliteCertificateDatabase.#ctor(System.String,System.String)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MimeKit.Cryptography" />
     <meta name="guid" content="M_MimeKit_Cryptography_SqliteCertificateDatabase__ctor_2" />
     <meta name="Description" content="Initialize a new instance of the class." />
-    <meta name="tocParentId" content="1520" />
+    <meta name="tocParentId" content="1557" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,17 +103,16 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Sqlite<wbr />Certificate<wbr />Database(String, String, SecureRandom) Constructor</h1>
+            <h1>Sqlite<wbr />Certificate<wbr />Database(String, String) Constructor</h1>
             <div class="summary">
             Initialize a new instance of the <a href="T_MimeKit_Cryptography_SqliteCertificateDatabase.htm">SqliteCertificateDatabase</a> class.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit_Cryptography.htm">MimeKit.Cryptography</a><br /><strong>Assembly:</strong> MimeKit.Cryptography (in MimeKit.Cryptography.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">SqliteCertificateDatabase</span>(
+              <strong>Namespace:</strong> <a href="N_MimeKit_Cryptography.htm">MimeKit.Cryptography</a><br /><strong>Assembly:</strong> MimeKit.Cryptography (in MimeKit.Cryptography.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">SqliteCertificateDatabase</span>(
 	<span class="identifier">string</span> <span class="parameter">fileName</span>,
-	<span class="identifier">string</span> <span class="parameter">password</span>,
-	<span class="identifier">SecureRandom</span> <span class="parameter">random</span>
-)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">fileName</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The file name.</dd><dt class="has-text-weight-normal"><span class="parameter">password</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The password used for encrypting and decrypting the private keys.</dd><dt class="has-text-weight-normal"><span class="parameter">random</span>  <span class="noLink">SecureRandom</span></dt><dd>The secure pseudo-random number generator.</dd></dl></div>
+	<span class="identifier">string</span> <span class="parameter">password</span>
+)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">fileName</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The file name.</dd><dt class="has-text-weight-normal"><span class="parameter">password</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The password used for encrypting and decrypting the private keys.</dd></dl></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
               <p>Creates a new <a href="T_MimeKit_Cryptography_SqliteCertificateDatabase.htm">SqliteCertificateDatabase</a> and opens a connection to the
@@ -121,10 +120,10 @@
             SQLite library.</p>
               <p>If Mono.Data.Sqlite is not available or if an alternative binding to the native
             SQLite library is preferred, then consider using
-            <a href="M_MimeKit_Cryptography_SqlCertificateDatabase__ctor.htm">SqlCertificateDatabase(DbConnection, String, SecureRandom)</a> instead.</p>
+            <a href="M_MimeKit_Cryptography_SqlCertificateDatabase__ctor.htm">SqlCertificateDatabase(DbConnection, String)</a> instead.</p>
             </div>
             <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDFCSection">
+            <div id="IDECSection">
               <table class="table is-hoverable">
                 <tr>
                   <td>
@@ -132,13 +131,10 @@
                   </td>
                   <td>
                     <p>
-                      <span class="parameter">fileName</span> is <span class="keyword"><span id="LSTEA1E81E6_0" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
+                      <span class="parameter">fileName</span> is <span class="keyword"><span id="LSTF4276FB3_0" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
                     <p>-or-</p>
                     <p>
-                      <span class="parameter">password</span> is <span class="keyword"><span id="LSTEA1E81E6_1" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
-                    <p>-or-</p>
-                    <p>
-                      <span class="parameter">random</span> is <span class="keyword"><span id="LSTEA1E81E6_2" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
+                      <span class="parameter">password</span> is <span class="keyword"><span id="LSTF4276FB3_1" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
                   </td>
                 </tr>
                 <tr>

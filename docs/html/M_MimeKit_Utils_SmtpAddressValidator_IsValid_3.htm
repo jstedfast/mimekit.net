@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>SmtpAddressValidator.IsValid(String) Method</title>
-    <meta name="Title" content="IsValid(String)" />
-    <meta name="Help.Id" content="M:MimeKit.Utils.SmtpAddressValidator.IsValid(System.String)" />
+    <title>SmtpAddressValidator.IsValid(String, SmtpAddressValidationOptions) Method</title>
+    <meta name="Title" content="IsValid(String, SmtpAddressValidationOptions)" />
+    <meta name="Help.Id" content="M:MimeKit.Utils.SmtpAddressValidator.IsValid(System.String,MimeKit.Utils.SmtpAddressValidationOptions)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MimeKit.Utils" />
     <meta name="guid" content="M_MimeKit_Utils_SmtpAddressValidator_IsValid_3" />
     <meta name="Description" content="Check whether an address is a valid SMTP address." />
-    <meta name="tocParentId" content="1994" />
+    <meta name="tocParentId" content="2037" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,30 +103,32 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Smtp<wbr />Address<wbr />Validator<span id="LST99C8CFA1_0" data-languageSpecificText="cpp=::|nu=."></span>Is<wbr />Valid(String) Method</h1>
+            <h1>Smtp<wbr />Address<wbr />Validator<span id="LST596EB86B_0" data-languageSpecificText="cpp=::|nu=."></span>Is<wbr />Valid(String, Smtp<wbr />Address<wbr />Validation<wbr />Options) Method</h1>
             <div class="summary">
             Check whether an address is a valid SMTP address.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit_Utils.htm">MimeKit.Utils</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">static</span> <span class="identifier">bool</span> <span class="identifier">IsValid</span>(
-	<span class="identifier">string</span> <span class="parameter">address</span>
-)</code></pre></div></div><h4 class="quickLinkHeader">Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">address</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The address.</dd></dl><h4 class="quickLinkHeader">Return Value</h4><a href="https://learn.microsoft.com/dotnet/api/system.boolean" target="_blank" rel="noopener noreferrer">Boolean</a><br /><span class="keyword"><span id="LST99C8CFA1_1" data-languageSpecificText="vb=True|nu=true"></span></span> if the address is valid; otherwise, <span class="keyword"><span id="LST99C8CFA1_2" data-languageSpecificText="vb=False|nu=false"></span></span>.</div>
+              <strong>Namespace:</strong> <a href="N_MimeKit_Utils.htm">MimeKit.Utils</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">static</span> <span class="identifier">bool</span> <span class="identifier">IsValid</span>(
+	<span class="identifier">string</span> <span class="parameter">address</span>,
+	<span class="identifier">SmtpAddressValidationOptions</span> <span class="parameter">options</span>
+)</code></pre></div></div><h4 class="quickLinkHeader">Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">address</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The address.</dd><dt class="has-text-weight-normal"><span class="parameter">options</span>  <a href="T_MimeKit_Utils_SmtpAddressValidationOptions.htm">SmtpAddressValidationOptions</a></dt><dd>The validation options.</dd></dl><h4 class="quickLinkHeader">Return Value</h4><a href="https://learn.microsoft.com/dotnet/api/system.boolean" target="_blank" rel="noopener noreferrer">Boolean</a><br /><span class="keyword"><span id="LST596EB86B_1" data-languageSpecificText="vb=True|nu=true"></span></span> if the address is valid; otherwise, <span class="keyword"><span id="LST596EB86B_2" data-languageSpecificText="vb=False|nu=false"></span></span>.</div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
               <p>Checks whether an <span class="code">addr-spec</span> (such as <span class="code">user@example.com</span>) is a valid SMTP address
-            as defined by <a href="https://www.rfc-editor.org/rfc/rfc5321#section-4.1.2">rfc5321</a>.</p>
+            as defined by <a href="https://www.rfc-editor.org/rfc/rfc5321#section-4.1.2">rfc5321</a>,
+            using the specified options.</p>
               <p>The address must not include a display name, angle brackets, comments, or folding whitespace.</p>
             </div>
             <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDECSection">
+            <div id="IDFCSection">
               <table class="table is-hoverable">
                 <tr>
                   <td>
                     <a href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a>
                   </td>
                   <td>
-                    <span class="parameter">address</span> is <span class="keyword"><span id="LST99C8CFA1_3" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
+                    <span class="parameter">address</span> is <span class="keyword"><span id="LST596EB86B_3" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
             </td>
                 </tr>
               </table>

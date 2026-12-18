@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>Socks5Client(String, Int32, NetworkCredential) Constructor</title>
-    <meta name="Title" content="Socks5Client(String, Int32, NetworkCredential)" />
-    <meta name="Help.Id" content="M:MailKit.Net.Proxy.Socks5Client.#ctor(System.String,System.Int32,System.Net.NetworkCredential)" />
+    <title>Socks5Client(String, Int32) Constructor</title>
+    <meta name="Title" content="Socks5Client(String, Int32)" />
+    <meta name="Help.Id" content="M:MailKit.Net.Proxy.Socks5Client.#ctor(System.String,System.Int32)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MailKit.Net.Proxy" />
     <meta name="guid" content="M_MailKit_Net_Proxy_Socks5Client__ctor" />
     <meta name="Description" content="Initializes a new instance of the class." />
-    <meta name="tocParentId" content="713" />
+    <meta name="tocParentId" content="716" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,17 +103,16 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Socks<wbr />5Client(String, Int<wbr />32, Network<wbr />Credential) Constructor</h1>
+            <h1>Socks<wbr />5Client(String, Int<wbr />32) Constructor</h1>
             <div class="summary">
             Initializes a new instance of the <a href="T_MailKit_Net_Proxy_Socks5Client.htm">Socks5Client</a> class.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MailKit_Net_Proxy.htm">MailKit.Net.Proxy</a><br /><strong>Assembly:</strong> MailKit (in MailKit.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">Socks5Client</span>(
+              <strong>Namespace:</strong> <a href="N_MailKit_Net_Proxy.htm">MailKit.Net.Proxy</a><br /><strong>Assembly:</strong> MailKit (in MailKit.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">Socks5Client</span>(
 	<span class="identifier">string</span> <span class="parameter">host</span>,
-	<span class="identifier">int</span> <span class="parameter">port</span>,
-	<span class="identifier">NetworkCredential</span> <span class="parameter">credentials</span>
-)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">host</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The host name of the proxy server.</dd><dt class="has-text-weight-normal"><span class="parameter">port</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>The proxy server port.</dd><dt class="has-text-weight-normal"><span class="parameter">credentials</span>  <a href="https://learn.microsoft.com/dotnet/api/system.net.networkcredential" target="_blank" rel="noopener noreferrer">NetworkCredential</a></dt><dd>The credentials to use to authenticate with the proxy server.</dd></dl></div>
+	<span class="identifier">int</span> <span class="parameter">port</span>
+)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">host</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The host name of the proxy server.</dd><dt class="has-text-weight-normal"><span class="parameter">port</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>The proxy server port.</dd></dl></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
             Initializes a new instance of the <a href="T_MailKit_Net_Proxy_Socks5Client.htm">Socks5Client</a> class.
@@ -149,19 +148,15 @@
               </div>
             </div>
             <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDGCSection">
+            <div id="IDFCSection">
               <table class="table is-hoverable">
                 <tr>
                   <td>
                     <a href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a>
                   </td>
                   <td>
-                    <p>
-                      <span class="parameter">host</span> is <span class="keyword"><span id="LSTF707795B_0" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
-                    <p>-or-</p>
-                    <p>
-                      <span class="parameter">credentials</span>is <span class="keyword"><span id="LSTF707795B_1" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
-                  </td>
+                    <span class="parameter">host</span> is <span class="keyword"><span id="LST87D56DC_0" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
+            </td>
                 </tr>
                 <tr>
                   <td>

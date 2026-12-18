@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -30,7 +30,7 @@
     <meta name="container" content="MimeKit.Text" />
     <meta name="guid" content="P_MimeKit_Text_HtmlTokenizer_ScriptingEnabled" />
     <meta name="Description" content="Get or set whether the tokenizer should behave as if scripting is enabled." />
-    <meta name="tocParentId" content="1811" />
+    <meta name="tocParentId" content="1848" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -109,10 +109,11 @@
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit_Text.htm">MimeKit.Text</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">bool</span> <span class="identifier">ScriptingEnabled</span> { <span class="keyword">get</span>; <span class="keyword">set</span>; }</code></pre></div></div><h4>Property Value</h4><a href="https://learn.microsoft.com/dotnet/api/system.boolean" target="_blank" rel="noopener noreferrer">Boolean</a><br /><span class="keyword"><span id="LST63FA5C19_1" data-languageSpecificText="vb=True|nu=true"></span></span> if the tokenizer should behave as if scripting is enabled; otherwise, <span class="keyword"><span id="LST63FA5C19_2" data-languageSpecificText="vb=False|nu=false"></span></span>.</div>
+              <strong>Namespace:</strong> <a href="N_MimeKit_Text.htm">MimeKit.Text</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">bool</span> <span class="identifier">ScriptingEnabled</span> { <span class="keyword">get</span>; <span class="keyword">set</span>; }</code></pre></div></div><h4>Property Value</h4><a href="https://learn.microsoft.com/dotnet/api/system.boolean" target="_blank" rel="noopener noreferrer">Boolean</a><br /><span class="keyword"><span id="LST63FA5C19_1" data-languageSpecificText="vb=True|nu=true"></span></span> if the tokenizer should behave as if scripting is enabled; otherwise, <span class="keyword"><span id="LST63FA5C19_2" data-languageSpecificText="vb=False|nu=false"></span></span>.</div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
               <p>Gets or sets whether the tokenizer should behave as if scripting is enabled.</p>
+              <p>The default is <span class="keyword"><span id="LST63FA5C19_3" data-languageSpecificText="vb=False|nu=false"></span></span>, matching typical email renderers.</p>
               <p>This corresponds to the scripting flag described in the HTML5 specification and controls
             how the content of <span class="code">&lt;noscript&gt;</span> elements is tokenized. When scripting is enabled, the
             content of a <span class="code">&lt;noscript&gt;</span> element is treated as raw text and emitted as an

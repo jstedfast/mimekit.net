@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>MessageEventArgs(Int32) Constructor</title>
-    <meta name="Title" content="MessageEventArgs(Int32)" />
-    <meta name="Help.Id" content="M:MailKit.MessageEventArgs.#ctor(System.Int32)" />
+    <title>MessageEventArgs(Int32, UniqueId) Constructor</title>
+    <meta name="Title" content="MessageEventArgs(Int32, UniqueId)" />
+    <meta name="Help.Id" content="M:MailKit.MessageEventArgs.#ctor(System.Int32,MailKit.UniqueId)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MailKit" />
     <meta name="guid" content="M_MailKit_MessageEventArgs__ctor_1" />
     <meta name="Description" content="Initializes a new instance of the class." />
-    <meta name="tocParentId" content="348" />
+    <meta name="tocParentId" content="351" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,21 +103,22 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Message<wbr />Event<wbr />Args(Int<wbr />32) Constructor</h1>
+            <h1>Message<wbr />Event<wbr />Args(Int<wbr />32, Unique<wbr />Id) Constructor</h1>
             <div class="summary">
             Initializes a new instance of the <a href="T_MailKit_MessageEventArgs.htm">MessageEventArgs</a> class.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MailKit.htm">MailKit</a><br /><strong>Assembly:</strong> MailKit (in MailKit.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">MessageEventArgs</span>(
-	<span class="identifier">int</span> <span class="parameter">index</span>
-)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">index</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>The message index.</dd></dl></div>
+              <strong>Namespace:</strong> <a href="N_MailKit.htm">MailKit</a><br /><strong>Assembly:</strong> MailKit (in MailKit.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">MessageEventArgs</span>(
+	<span class="identifier">int</span> <span class="parameter">index</span>,
+	<span class="identifier">UniqueId</span> <span class="parameter">uid</span>
+)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">index</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>The message index.</dd><dt class="has-text-weight-normal"><span class="parameter">uid</span>  <a href="T_MailKit_UniqueId.htm">UniqueId</a></dt><dd>The unique id of the message.</dd></dl></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
             Creates a new <a href="T_MailKit_MessageEventArgs.htm">MessageEventArgs</a>.
             </div>
             <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDDCSection">
+            <div id="IDECSection">
               <table class="table is-hoverable">
                 <tr>
                   <td>

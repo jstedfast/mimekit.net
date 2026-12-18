@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>SearchQuery.And(SearchQuery, SearchQuery) Method</title>
-    <meta name="Title" content="And(SearchQuery, SearchQuery)" />
-    <meta name="Help.Id" content="M:MailKit.Search.SearchQuery.And(MailKit.Search.SearchQuery,MailKit.Search.SearchQuery)" />
+    <title>SearchQuery.And(SearchQuery) Method</title>
+    <meta name="Title" content="And(SearchQuery)" />
+    <meta name="Help.Id" content="M:MailKit.Search.SearchQuery.And(MailKit.Search.SearchQuery)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MailKit.Search" />
     <meta name="guid" content="M_MailKit_Search_SearchQuery_And" />
     <meta name="Description" content="Create a conditional AND operation." />
-    <meta name="tocParentId" content="787" />
+    <meta name="tocParentId" content="790" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,34 +103,29 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Search<wbr />Query<span id="LST281DA69D_0" data-languageSpecificText="cpp=::|nu=."></span>And(Search<wbr />Query, Search<wbr />Query) Method</h1>
+            <h1>Search<wbr />Query<span id="LSTFF93E524_0" data-languageSpecificText="cpp=::|nu=."></span>And(Search<wbr />Query) Method</h1>
             <div class="summary">
             Create a conditional AND operation.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MailKit_Search.htm">MailKit.Search</a><br /><strong>Assembly:</strong> MailKit (in MailKit.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">static</span> <span class="identifier">BinarySearchQuery</span> <span class="identifier">And</span>(
-	<span class="identifier">SearchQuery</span> <span class="parameter">left</span>,
-	<span class="identifier">SearchQuery</span> <span class="parameter">right</span>
-)</code></pre></div></div><h4 class="quickLinkHeader">Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">left</span>  <a href="T_MailKit_Search_SearchQuery.htm">SearchQuery</a></dt><dd>The first operand.</dd><dt class="has-text-weight-normal"><span class="parameter">right</span>  <a href="T_MailKit_Search_SearchQuery.htm">SearchQuery</a></dt><dd>The second operand.</dd></dl><h4 class="quickLinkHeader">Return Value</h4><a href="T_MailKit_Search_BinarySearchQuery.htm">BinarySearchQuery</a><br />A <a href="T_MailKit_Search_BinarySearchQuery.htm">BinarySearchQuery</a> representing the conditional AND operation.</div>
+              <strong>Namespace:</strong> <a href="N_MailKit_Search.htm">MailKit.Search</a><br /><strong>Assembly:</strong> MailKit (in MailKit.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">BinarySearchQuery</span> <span class="identifier">And</span>(
+	<span class="identifier">SearchQuery</span> <span class="parameter">expr</span>
+)</code></pre></div></div><h4 class="quickLinkHeader">Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">expr</span>  <a href="T_MailKit_Search_SearchQuery.htm">SearchQuery</a></dt><dd>An additional query to execute.</dd></dl><h4 class="quickLinkHeader">Return Value</h4><a href="T_MailKit_Search_BinarySearchQuery.htm">BinarySearchQuery</a><br />A <a href="T_MailKit_Search_BinarySearchQuery.htm">BinarySearchQuery</a> representing the conditional AND operation.</div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
             A conditional AND operation only evaluates the second operand if the first operand evaluates to true.
             </div>
             <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDFCSection">
+            <div id="IDECSection">
               <table class="table is-hoverable">
                 <tr>
                   <td>
                     <a href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a>
                   </td>
                   <td>
-                    <p>
-                      <span class="parameter">left</span> is <span class="keyword"><span id="LST281DA69D_1" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
-                    <p>-or-</p>
-                    <p>
-                      <span class="parameter">right</span> is <span class="keyword"><span id="LST281DA69D_2" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
-                  </td>
+                    <span class="parameter">expr</span> is <span class="keyword"><span id="LSTFF93E524_1" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
+            </td>
                 </tr>
               </table>
             </div>

@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>MimeComplianceIssue(MimeComplianceContext, MimeComplianceViolation, Int64, Int32, Int32, MimeCompliancePositionKind) Constructor</title>
-    <meta name="Title" content="MimeComplianceIssue(MimeComplianceContext, MimeComplianceViolation, Int64, Int32, Int32, MimeCompliancePositionKind)" />
-    <meta name="Help.Id" content="M:MimeKit.MimeComplianceIssue.#ctor(MimeKit.MimeComplianceContext,MimeKit.MimeComplianceViolation,System.Int64,System.Int32,System.Int32,MimeKit.MimeCompliancePositionKind)" />
+    <title>MimeComplianceIssue(MimeComplianceContext, MimeComplianceViolation, Int64, Int32, Int32) Constructor</title>
+    <meta name="Title" content="MimeComplianceIssue(MimeComplianceContext, MimeComplianceViolation, Int64, Int32, Int32)" />
+    <meta name="Help.Id" content="M:MimeKit.MimeComplianceIssue.#ctor(MimeKit.MimeComplianceContext,MimeKit.MimeComplianceViolation,System.Int64,System.Int32,System.Int32)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MimeKit" />
     <meta name="guid" content="M_MimeKit_MimeComplianceIssue__ctor" />
     <meta name="Description" content="Initialize a new instance of the struct." />
-    <meta name="tocParentId" content="1094" />
+    <meta name="tocParentId" content="1097" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,26 +103,25 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Mime<wbr />Compliance<wbr />Issue(Mime<wbr />Compliance<wbr />Context, Mime<wbr />Compliance<wbr />Violation, Int<wbr />64, Int<wbr />32, Int<wbr />32, Mime<wbr />Compliance<wbr />Position<wbr />Kind) Constructor</h1>
+            <h1>Mime<wbr />Compliance<wbr />Issue(Mime<wbr />Compliance<wbr />Context, Mime<wbr />Compliance<wbr />Violation, Int<wbr />64, Int<wbr />32, Int<wbr />32) Constructor</h1>
             <div class="summary">
             Initialize a new instance of the <a href="T_MimeKit_MimeComplianceIssue.htm">MimeComplianceIssue</a> struct.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit.htm">MimeKit</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">MimeComplianceIssue</span>(
+              <strong>Namespace:</strong> <a href="N_MimeKit.htm">MimeKit</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">MimeComplianceIssue</span>(
 	<span class="identifier">MimeComplianceContext</span> <span class="parameter">context</span>,
 	<span class="identifier">MimeComplianceViolation</span> <span class="parameter">violation</span>,
 	<span class="identifier">long</span> <span class="parameter">streamOffset</span>,
 	<span class="identifier">int</span> <span class="parameter">lineNumber</span>,
-	<span class="identifier">int</span> <span class="parameter">columnNumber</span>,
-	<span class="identifier">MimeCompliancePositionKind</span> <span class="parameter">positionKind</span>
-)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">context</span>  <a href="T_MimeKit_MimeComplianceContext.htm">MimeComplianceContext</a></dt><dd>The context that the message is being used in.</dd><dt class="has-text-weight-normal"><span class="parameter">violation</span>  <a href="T_MimeKit_MimeComplianceViolation.htm">MimeComplianceViolation</a></dt><dd>The specific MIME compliance violation that occurred.</dd><dt class="has-text-weight-normal"><span class="parameter">streamOffset</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int64" target="_blank" rel="noopener noreferrer">Int64</a></dt><dd>The offset within the stream where the violation was found.</dd><dt class="has-text-weight-normal"><span class="parameter">lineNumber</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>The one-based line number where the violation was found.</dd><dt class="has-text-weight-normal"><span class="parameter">columnNumber</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>The one-based column number where the violation was found, or <span class="code">0</span> if unknown.</dd><dt class="has-text-weight-normal"><span class="parameter">positionKind</span>  <a href="T_MimeKit_MimeCompliancePositionKind.htm">MimeCompliancePositionKind</a></dt><dd>What the position refers to.</dd></dl></div>
+	<span class="identifier">int</span> <span class="parameter">columnNumber</span>
+)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">context</span>  <a href="T_MimeKit_MimeComplianceContext.htm">MimeComplianceContext</a></dt><dd>The context that the message is being used in.</dd><dt class="has-text-weight-normal"><span class="parameter">violation</span>  <a href="T_MimeKit_MimeComplianceViolation.htm">MimeComplianceViolation</a></dt><dd>The specific MIME compliance violation that occurred.</dd><dt class="has-text-weight-normal"><span class="parameter">streamOffset</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int64" target="_blank" rel="noopener noreferrer">Int64</a></dt><dd>The offset within the stream where the violation was found.</dd><dt class="has-text-weight-normal"><span class="parameter">lineNumber</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>The one-based line number where the violation was found.</dd><dt class="has-text-weight-normal"><span class="parameter">columnNumber</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>The one-based column number where the violation was found, or <span class="code">0</span> if unknown.</dd></dl></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
             Creates a new <a href="T_MimeKit_MimeComplianceIssue.htm">MimeComplianceIssue</a> that will be rated for the specified context.
             </div>
             <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDICSection">
+            <div id="IDHCSection">
               <table class="table is-hoverable">
                 <tr>
                   <td>
@@ -134,9 +133,6 @@
                     <p>-or-</p>
                     <p>
                       <span class="parameter">violation</span> is not a valid <a href="T_MimeKit_MimeComplianceViolation.htm">MimeComplianceViolation</a>.</p>
-                    <p>-or-</p>
-                    <p>
-                      <span class="parameter">positionKind</span> is not a valid <a href="T_MimeKit_MimeCompliancePositionKind.htm">MimeCompliancePositionKind</a>.</p>
                   </td>
                 </tr>
               </table>

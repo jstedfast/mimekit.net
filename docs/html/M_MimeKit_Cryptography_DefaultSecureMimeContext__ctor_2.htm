@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>DefaultSecureMimeContext(IX509CertificateDatabase) Constructor</title>
-    <meta name="Title" content="DefaultSecureMimeContext(IX509CertificateDatabase)" />
-    <meta name="Help.Id" content="M:MimeKit.Cryptography.DefaultSecureMimeContext.#ctor(MimeKit.Cryptography.IX509CertificateDatabase)" />
+    <title>DefaultSecureMimeContext(IX509CertificateDatabase, SecureRandom) Constructor</title>
+    <meta name="Title" content="DefaultSecureMimeContext(IX509CertificateDatabase, SecureRandom)" />
+    <meta name="Help.Id" content="M:MimeKit.Cryptography.DefaultSecureMimeContext.#ctor(MimeKit.Cryptography.IX509CertificateDatabase,Org.BouncyCastle.Security.SecureRandom)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MimeKit.Cryptography" />
     <meta name="guid" content="M_MimeKit_Cryptography_DefaultSecureMimeContext__ctor_2" />
     <meta name="Description" content="Initialize a new instance of the class." />
-    <meta name="tocParentId" content="1317" />
+    <meta name="tocParentId" content="1354" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,29 +103,34 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Default<wbr />Secure<wbr />Mime<wbr />Context(IX<wbr />509Certificate<wbr />Database) Constructor</h1>
+            <h1>Default<wbr />Secure<wbr />Mime<wbr />Context(IX<wbr />509Certificate<wbr />Database, SecureRandom) Constructor</h1>
             <div class="summary">
             Initialize a new instance of the <a href="T_MimeKit_Cryptography_DefaultSecureMimeContext.htm">DefaultSecureMimeContext</a> class.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit_Cryptography.htm">MimeKit.Cryptography</a><br /><strong>Assembly:</strong> MimeKit.Cryptography (in MimeKit.Cryptography.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">DefaultSecureMimeContext</span>(
-	<span class="identifier">IX509CertificateDatabase</span> <span class="parameter">database</span>
-)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">database</span>  <a href="T_MimeKit_Cryptography_IX509CertificateDatabase.htm">IX509CertificateDatabase</a></dt><dd>The certificate database.</dd></dl></div>
+              <strong>Namespace:</strong> <a href="N_MimeKit_Cryptography.htm">MimeKit.Cryptography</a><br /><strong>Assembly:</strong> MimeKit.Cryptography (in MimeKit.Cryptography.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">DefaultSecureMimeContext</span>(
+	<span class="identifier">IX509CertificateDatabase</span> <span class="parameter">database</span>,
+	<span class="identifier">SecureRandom</span> <span class="parameter">random</span>
+)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">database</span>  <a href="T_MimeKit_Cryptography_IX509CertificateDatabase.htm">IX509CertificateDatabase</a></dt><dd>The certificate database.</dd><dt class="has-text-weight-normal"><span class="parameter">random</span>  <span class="noLink">SecureRandom</span></dt><dd>A secure pseudo-random number generator.</dd></dl></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
             This constructor is useful for supplying a custom <a href="T_MimeKit_Cryptography_IX509CertificateDatabase.htm">IX509CertificateDatabase</a>.
             </div>
             <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDDCSection">
+            <div id="IDECSection">
               <table class="table is-hoverable">
                 <tr>
                   <td>
                     <a href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a>
                   </td>
                   <td>
-                    <span class="parameter">database</span> is <span class="keyword"><span id="LSTE3570799_0" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
-            </td>
+                    <p>
+                      <span class="parameter">database</span> is <span class="keyword"><span id="LSTA980DA8E_0" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
+                    <p>-or-</p>
+                    <p>
+                      <span class="parameter">random</span> is <span class="keyword"><span id="LSTA980DA8E_1" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
+                  </td>
                 </tr>
               </table>
             </div>

@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>X509CertificateStore.Export(String) Method</title>
-    <meta name="Title" content="Export(String)" />
-    <meta name="Help.Id" content="M:MimeKit.Cryptography.X509CertificateStore.Export(System.String)" />
+    <title>X509CertificateStore.Export(String, String) Method</title>
+    <meta name="Title" content="Export(String, String)" />
+    <meta name="Help.Id" content="M:MimeKit.Cryptography.X509CertificateStore.Export(System.String,System.String)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MimeKit.Cryptography" />
     <meta name="guid" content="M_MimeKit_Cryptography_X509CertificateStore_Export_3" />
-    <meta name="Description" content="Exports the certificates to an unencrypted file." />
-    <meta name="tocParentId" content="1581" />
+    <meta name="Description" content="Exports the specified stream and password to a pkcs12 encrypted file." />
+    <meta name="tocParentId" content="1618" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,29 +103,34 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>X509Certificate<wbr />Store<span id="LST4DF05FD0_0" data-languageSpecificText="cpp=::|nu=."></span>Export(String) Method</h1>
+            <h1>X509Certificate<wbr />Store<span id="LST447A1F67_0" data-languageSpecificText="cpp=::|nu=."></span>Export(String, String) Method</h1>
             <div class="summary">
-            Exports the certificates to an unencrypted file.
+            Exports the specified stream and password to a pkcs12 encrypted file.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit_Cryptography.htm">MimeKit.Cryptography</a><br /><strong>Assembly:</strong> MimeKit.Cryptography (in MimeKit.Cryptography.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">void</span> <span class="identifier">Export</span>(
-	<span class="identifier">string</span> <span class="parameter">fileName</span>
-)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">fileName</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The file path to write to.</dd></dl></div>
+              <strong>Namespace:</strong> <a href="N_MimeKit_Cryptography.htm">MimeKit.Cryptography</a><br /><strong>Assembly:</strong> MimeKit.Cryptography (in MimeKit.Cryptography.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">void</span> <span class="identifier">Export</span>(
+	<span class="identifier">string</span> <span class="parameter">fileName</span>,
+	<span class="identifier">string</span> <span class="parameter">password</span>
+)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">fileName</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The file path to write to.</dd><dt class="has-text-weight-normal"><span class="parameter">password</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The password to use to lock the private keys.</dd></dl></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
-            Exports the certificates to an unencrypted file.
+            Exports the specified stream and password to a pkcs12 encrypted file.
             </div>
             <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDDCSection">
+            <div id="IDECSection">
               <table class="table is-hoverable">
                 <tr>
                   <td>
                     <a href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a>
                   </td>
                   <td>
-                    <span class="parameter">fileName</span> is <span class="keyword"><span id="LST4DF05FD0_1" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
-            </td>
+                    <p>
+                      <span class="parameter">fileName</span> is <span class="keyword"><span id="LST447A1F67_1" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
+                    <p>-or-</p>
+                    <p>
+                      <span class="parameter">password</span> is <span class="keyword"><span id="LST447A1F67_2" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
+                  </td>
                 </tr>
                 <tr>
                   <td>

@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -30,7 +30,7 @@
     <meta name="container" content="MimeKit" />
     <meta name="guid" content="T_MimeKit_TextPart" />
     <meta name="Description" content="A textual MIME part." />
-    <meta name="tocParentId" content="897" />
+    <meta name="tocParentId" content="900" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -109,7 +109,7 @@
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit.htm">MimeKit</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">class</span> <span class="identifier">TextPart</span> : <span class="identifier">MimePart</span>, <span class="identifier">ITextPart</span>, 
+              <strong>Namespace:</strong> <a href="N_MimeKit.htm">MimeKit</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">class</span> <span class="identifier">TextPart</span> : <span class="identifier">MimePart</span>, <span class="identifier">ITextPart</span>, 
 	<span class="identifier">IMimePart</span>, <span class="identifier">IMimeEntity</span>, <span class="identifier">IDisposable</span></code></pre></div></div><dl class="inheritanceHierarchy"><dt>Inheritance</dt><dd><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  <span class="icon is-small"><i class="fa fa-arrow-right"></i></span>  <a href="T_MimeKit_MimeEntity.htm">MimeEntity</a>  <span class="icon is-small"><i class="fa fa-arrow-right"></i></span>  <a href="T_MimeKit_MimePart.htm">MimePart</a>  <span class="icon is-small"><i class="fa fa-arrow-right"></i></span>  <span class="selflink">TextPart</span></dd></dl><dl class="implementsList"><dt>Implements</dt><dd><a href="T_MimeKit_IMimeEntity.htm">IMimeEntity</a>, <a href="T_MimeKit_IMimePart.htm">IMimePart</a>, <a href="T_MimeKit_ITextPart.htm">ITextPart</a>, <a href="https://learn.microsoft.com/dotnet/api/system.idisposable" target="_blank" rel="noopener noreferrer">IDisposable</a></dd></dl></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
@@ -367,7 +367,7 @@ class HtmlPreviewVisitor : MimeVisitor
                 </tr>
                 <tr>
                   <td>
-                    <a href="M_MimeKit_TextPart__ctor_4.htm">TextPart(String)</a>
+                    <a href="M_MimeKit_TextPart__ctor_3.htm">TextPart(String)</a>
                   </td>
                   <td>
             Initialize a new instance of the <span class="selflink">TextPart</span>
@@ -385,7 +385,7 @@ class HtmlPreviewVisitor : MimeVisitor
                 </tr>
                 <tr>
                   <td>
-                    <a href="M_MimeKit_TextPart__ctor_3.htm">TextPart(String, <span id="LSTBE9A705C_1" data-languageSpecificText="cpp=array&lt;"></span>Object<span id="LSTBE9A705C_2" data-languageSpecificText="cpp=&gt;|cs=[]|vb=()|nu=[]|fs=[]"></span>)</a>
+                    <a href="M_MimeKit_TextPart__ctor_4.htm">TextPart(String, <span id="LSTBE9A705C_1" data-languageSpecificText="cpp=array&lt;"></span>Object<span id="LSTBE9A705C_2" data-languageSpecificText="cpp=&gt;|cs=[]|vb=()|nu=[]|fs=[]"></span>)</a>
                   </td>
                   <td>
             Initialize a new instance of the <span class="selflink">TextPart</span>
@@ -531,6 +531,14 @@ class HtmlPreviewVisitor : MimeVisitor
                   </td>
                   <td>
             Get whether this text part contains HTML.
+            </td>
+                </tr>
+                <tr>
+                  <td>
+                    <a href="P_MimeKit_TextPart_IsMarkdown.htm">IsMarkdown</a>
+                  </td>
+                  <td>
+            Get whether this text part contains Markdown.
             </td>
                 </tr>
                 <tr>

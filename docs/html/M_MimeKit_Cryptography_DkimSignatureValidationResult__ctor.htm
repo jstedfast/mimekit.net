@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -30,7 +30,7 @@
     <meta name="container" content="MimeKit.Cryptography" />
     <meta name="guid" content="M_MimeKit_Cryptography_DkimSignatureValidationResult__ctor" />
     <meta name="Description" content="Initialize a new instance of the class." />
-    <meta name="tocParentId" content="1327" />
+    <meta name="tocParentId" content="1364" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -109,7 +109,7 @@
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit_Cryptography.htm">MimeKit.Cryptography</a><br /><strong>Assembly:</strong> MimeKit.Cryptography (in MimeKit.Cryptography.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">DkimSignatureValidationResult</span>(
+              <strong>Namespace:</strong> <a href="N_MimeKit_Cryptography.htm">MimeKit.Cryptography</a><br /><strong>Assembly:</strong> MimeKit.Cryptography (in MimeKit.Cryptography.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">DkimSignatureValidationResult</span>(
 	<span class="identifier">DkimSignatureStatus</span> <span class="parameter">status</span>,
 	<span class="identifier">string</span> <span class="parameter">domain</span>,
 	<span class="identifier">string</span> <span class="parameter">selector</span>,
@@ -118,7 +118,8 @@
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
               <p>Creates a new <a href="T_MimeKit_Cryptography_DkimSignatureValidationResult.htm">DkimSignatureValidationResult</a> for a DKIM-Signature that was verified by
-            some other means, such as an upstream MTA that recorded its results in an Authentication-Results header.</p>
+            some other means, such as an upstream MTA that recorded its results in an Authentication-Results header.
+            This does not parse the optional header or establish timestamps, body coverage or cryptographic validity.</p>
               <p>This is useful for passing DKIM results to
             <a href="M_MimeKit_Cryptography_DmarcVerifier_Verify_2.htm">Verify(MimeMessage, IEnumerable<span id="LSTC1503287_0" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>DkimSignatureValidationResult<span id="LSTC1503287_1" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>, SpfCheckResult, CancellationToken)</a>.</p>
             </div>

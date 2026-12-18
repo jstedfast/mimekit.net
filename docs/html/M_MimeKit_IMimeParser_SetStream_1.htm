@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>IMimeParser.SetStream(Stream, MimeFormat, MimeContentStorage) Method</title>
-    <meta name="Title" content="SetStream(Stream, MimeFormat, MimeContentStorage)" />
-    <meta name="Help.Id" content="M:MimeKit.IMimeParser.SetStream(System.IO.Stream,MimeKit.MimeFormat,MimeKit.MimeContentStorage)" />
+    <title>IMimeParser.SetStream(Stream, MimeFormat) Method</title>
+    <meta name="Title" content="SetStream(Stream, MimeFormat)" />
+    <meta name="Help.Id" content="M:MimeKit.IMimeParser.SetStream(System.IO.Stream,MimeKit.MimeFormat)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MimeKit" />
     <meta name="guid" content="M_MimeKit_IMimeParser_SetStream_1" />
     <meta name="Description" content="Set the stream to parse." />
-    <meta name="tocParentId" content="994" />
+    <meta name="tocParentId" content="997" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,51 +103,29 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>IMime<wbr />Parser<span id="LST42E8C254_0" data-languageSpecificText="cpp=::|nu=."></span>Set<wbr />Stream(Stream, Mime<wbr />Format, Mime<wbr />Content<wbr />Storage) Method</h1>
+            <h1>IMime<wbr />Parser<span id="LST3114532F_0" data-languageSpecificText="cpp=::|nu=."></span>Set<wbr />Stream(Stream, Mime<wbr />Format) Method</h1>
             <div class="summary">
             Set the stream to parse.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit.htm">MimeKit</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">void</span> <span class="identifier">SetStream</span>(
+              <strong>Namespace:</strong> <a href="N_MimeKit.htm">MimeKit</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">void</span> <span class="identifier">SetStream</span>(
 	<span class="identifier">Stream</span> <span class="parameter">stream</span>,
-	<span class="identifier">MimeFormat</span> <span class="parameter">format</span>,
-	<span class="identifier">MimeContentStorage</span> <span class="parameter">storage</span>
-)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">stream</span>  <a href="https://learn.microsoft.com/dotnet/api/system.io.stream" target="_blank" rel="noopener noreferrer">Stream</a></dt><dd>The stream to parse.</dd><dt class="has-text-weight-normal"><span class="parameter">format</span>  <a href="T_MimeKit_MimeFormat.htm">MimeFormat</a></dt><dd>The format of the stream.</dd><dt class="has-text-weight-normal"><span class="parameter">storage</span>  <a href="T_MimeKit_MimeContentStorage.htm">MimeContentStorage</a></dt><dd>The storage used for parsed MIME part content.</dd></dl></div>
+	<span class="identifier">MimeFormat</span> <span class="parameter">format</span> = <span class="identifier">MimeFormat</span>.Entity
+)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">stream</span>  <a href="https://learn.microsoft.com/dotnet/api/system.io.stream" target="_blank" rel="noopener noreferrer">Stream</a></dt><dd>The stream to parse.</dd><dt class="has-text-weight-normal"><span class="parameter">format</span>  <a href="T_MimeKit_MimeFormat.htm">MimeFormat</a>  (Optional)</dt><dd>The format of the stream.</dd></dl></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
-              <p>Sets the stream to parse.</p>
-              <p>
-                <a href="T_MimeKit_MimeContentStorage.htm">Memory</a> copies MIME part content into memory (the default).
-            <a href="T_MimeKit_MimeContentStorage.htm">Source</a> references content in the seekable input stream instead.
-            The caller owns the stream in both modes. With Source, keep it open and its contents unchanged
-            while the parsed content is in use. Disposing parsed messages or entities does not close the input stream.</p>
+            Sets the stream to parse, copying MIME part content into memory.
             </div>
             <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDFCSection">
+            <div id="IDECSection">
               <table class="table is-hoverable">
-                <tr>
-                  <td>
-                    <a href="https://learn.microsoft.com/dotnet/api/system.argumentoutofrangeexception" target="_blank" rel="noopener noreferrer">ArgumentOutOfRangeException</a>
-                  </td>
-                  <td>
-                    <span class="parameter">format</span> or <span class="parameter">storage</span> is not a valid value.
-            </td>
-                </tr>
-                <tr>
-                  <td>
-                    <a href="https://learn.microsoft.com/dotnet/api/system.argumentexception" target="_blank" rel="noopener noreferrer">ArgumentException</a>
-                  </td>
-                  <td>
-                    <span class="parameter">storage</span> is <a href="T_MimeKit_MimeContentStorage.htm">Source</a> and <span class="parameter">stream</span> is not seekable.
-            </td>
-                </tr>
                 <tr>
                   <td>
                     <a href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a>
                   </td>
                   <td>
-                    <span class="parameter">stream</span> is <span class="keyword"><span id="LST42E8C254_1" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
+                    <span class="parameter">stream</span> is <span class="keyword"><span id="LST3114532F_1" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
             </td>
                 </tr>
               </table>

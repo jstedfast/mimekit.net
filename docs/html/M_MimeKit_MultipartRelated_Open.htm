@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>MultipartRelated.Open(Uri, String, String) Method</title>
-    <meta name="Title" content="Open(Uri, String, String)" />
-    <meta name="Help.Id" content="M:MimeKit.MultipartRelated.Open(System.Uri,System.String@,System.String@)" />
+    <title>MultipartRelated.Open(Uri) Method</title>
+    <meta name="Title" content="Open(Uri)" />
+    <meta name="Help.Id" content="M:MimeKit.MultipartRelated.Open(System.Uri)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MimeKit" />
     <meta name="guid" content="M_MimeKit_MultipartRelated_Open" />
     <meta name="Description" content="Open a stream for reading the decoded content of the MIME part specified by the provided URI." />
-    <meta name="tocParentId" content="1181" />
+    <meta name="tocParentId" content="1184" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,30 +103,28 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Multipart<wbr />Related<span id="LSTB8858AF8_0" data-languageSpecificText="cpp=::|nu=."></span>Open(Uri, String<span id="LSTB8858AF8_1" data-languageSpecificText="cpp=%"></span>, String<span id="LSTB8858AF8_2" data-languageSpecificText="cpp=%"></span>) Method</h1>
+            <h1>Multipart<wbr />Related<span id="LSTF99AD5AD_0" data-languageSpecificText="cpp=::|nu=."></span>Open(Uri) Method</h1>
             <div class="summary">
             Open a stream for reading the decoded content of the MIME part specified by the provided URI.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit.htm">MimeKit</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">Stream</span> <span class="identifier">Open</span>(
-	<span class="identifier">Uri</span> <span class="parameter">uri</span>,
-	<span class="keyword">out</span> <span class="identifier">string</span> <span class="parameter">mimeType</span>,
-	<span class="keyword">out</span> <span class="identifier">string</span>?? <span class="parameter">charset</span>
-)</code></pre></div></div><h4 class="quickLinkHeader">Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">uri</span>  <a href="https://learn.microsoft.com/dotnet/api/system.uri" target="_blank" rel="noopener noreferrer">Uri</a></dt><dd>The URI.</dd><dt class="has-text-weight-normal"><span class="parameter">mimeType</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a><span id="LSTB8858AF8_3" data-languageSpecificText="cpp=%"></span></dt><dd>The mime-type of the content.</dd><dt class="has-text-weight-normal"><span class="parameter">charset</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a><span id="LSTB8858AF8_4" data-languageSpecificText="cpp=%"></span></dt><dd>The charset of the content (if the content is text-based)</dd></dl><h4 class="quickLinkHeader">Return Value</h4><a href="https://learn.microsoft.com/dotnet/api/system.io.stream" target="_blank" rel="noopener noreferrer">Stream</a><br />A stream for reading the decoded content of the MIME part specified by the provided URI.<h4 class="quickLinkHeader">Implements</h4><a href="M_MimeKit_IMultipartRelated_Open.htm">IMultipartRelated<span id="LSTB8858AF8_5" data-languageSpecificText="cs=.|vb=.|cpp=::|nu=.|fs=."></span>Open(Uri, String<span id="LSTB8858AF8_6" data-languageSpecificText="cpp=%"></span>, String<span id="LSTB8858AF8_7" data-languageSpecificText="cpp=%"></span>)</a><br /></div>
+              <strong>Namespace:</strong> <a href="N_MimeKit.htm">MimeKit</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">Stream</span> <span class="identifier">Open</span>(
+	<span class="identifier">Uri</span> <span class="parameter">uri</span>
+)</code></pre></div></div><h4 class="quickLinkHeader">Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">uri</span>  <a href="https://learn.microsoft.com/dotnet/api/system.uri" target="_blank" rel="noopener noreferrer">Uri</a></dt><dd>The URI.</dd></dl><h4 class="quickLinkHeader">Return Value</h4><a href="https://learn.microsoft.com/dotnet/api/system.io.stream" target="_blank" rel="noopener noreferrer">Stream</a><br />A stream for reading the decoded content of the MIME part specified by the provided URI.<h4 class="quickLinkHeader">Implements</h4><a href="M_MimeKit_IMultipartRelated_Open.htm">IMultipartRelated<span id="LSTF99AD5AD_1" data-languageSpecificText="cs=.|vb=.|cpp=::|nu=.|fs=."></span>Open(Uri)</a><br /></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
             Opens a stream for reading the decoded content of the MIME part specified by the provided URI.
             </div>
             <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDGCSection">
+            <div id="IDECSection">
               <table class="table is-hoverable">
                 <tr>
                   <td>
                     <a href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a>
                   </td>
                   <td>
-                    <span class="parameter">uri</span> is <span class="keyword"><span id="LSTB8858AF8_8" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
+                    <span class="parameter">uri</span> is <span class="keyword"><span id="LSTF99AD5AD_2" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
             </td>
                 </tr>
                 <tr>

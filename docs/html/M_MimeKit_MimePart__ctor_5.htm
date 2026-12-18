@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>MimePart(String) Constructor</title>
-    <meta name="Title" content="MimePart(String)" />
-    <meta name="Help.Id" content="M:MimeKit.MimePart.#ctor(System.String)" />
+    <title>MimePart(String, String, Object[]) Constructor</title>
+    <meta name="Title" content="MimePart(String, String, Object[])" />
+    <meta name="Help.Id" content="M:MimeKit.MimePart.#ctor(System.String,System.String,System.Object[])" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MimeKit" />
     <meta name="guid" content="M_MimeKit_MimePart__ctor_5" />
-    <meta name="Description" content="Initialize a new instance of the class with the specified content type." />
-    <meta name="tocParentId" content="1151" />
+    <meta name="Description" content="Initialize a new instance of the class with the specified media type and subtype." />
+    <meta name="tocParentId" content="1154" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,38 +103,52 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Mime<wbr />Part(String) Constructor</h1>
+            <h1>Mime<wbr />Part(String, String, <span id="LST5E2A94F1_0" data-languageSpecificText="cpp=array&lt;"></span>Object<span id="LST5E2A94F1_1" data-languageSpecificText="cpp=&gt;|vb=()|nu=[]"></span>) Constructor</h1>
             <div class="summary">
             Initialize a new instance of the <a href="T_MimeKit_MimePart.htm">MimePart</a> class
-            with the specified content type.
+            with the specified media type and subtype.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit.htm">MimeKit</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">MimePart</span>(
-	<span class="identifier">string</span> <span class="parameter">contentType</span>
-)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">contentType</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The content type.</dd></dl></div>
+              <strong>Namespace:</strong> <a href="N_MimeKit.htm">MimeKit</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">MimePart</span>(
+	<span class="identifier">string</span> <span class="parameter">mediaType</span>,
+	<span class="identifier">string</span> <span class="parameter">mediaSubtype</span>,
+	<span class="keyword">params</span> <span class="identifier">Object</span>[] <span class="parameter">args</span>
+)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">mediaType</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The media type.</dd><dt class="has-text-weight-normal"><span class="parameter">mediaSubtype</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The media subtype.</dd><dt class="has-text-weight-normal"><span class="parameter">args</span>  <span id="LST5E2A94F1_2" data-languageSpecificText="cpp=array&lt;"></span><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a><span id="LST5E2A94F1_3" data-languageSpecificText="cpp=&gt;|vb=()|nu=[]"></span></dt><dd>An array of initialization parameters: headers and part content.</dd></dl></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
-            Creates a new <a href="T_MimeKit_MimePart.htm">MimePart</a> with the specified Content-Type value.
+            Creates a new <a href="T_MimeKit_MimePart.htm">MimePart</a> with the specified media type and subtype.
             </div>
             <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDDCSection">
+            <div id="IDFCSection">
               <table class="table is-hoverable">
                 <tr>
                   <td>
                     <a href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a>
                   </td>
                   <td>
-                    <span class="parameter">contentType</span> is <span class="keyword"><span id="LST8279D3E9_0" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
-            </td>
+                    <p>
+                      <span class="parameter">mediaType</span> is <span class="keyword"><span id="LST5E2A94F1_4" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
+                    <p>-or-</p>
+                    <p>
+                      <span class="parameter">mediaSubtype</span> is <span class="keyword"><span id="LST5E2A94F1_5" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
+                    <p>-or-</p>
+                    <p>
+                      <span class="parameter">args</span> is <span class="keyword"><span id="LST5E2A94F1_6" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
+                  </td>
                 </tr>
                 <tr>
                   <td>
-                    <a href="T_MimeKit_ParseException.htm">ParseException</a>
+                    <a href="https://learn.microsoft.com/dotnet/api/system.argumentexception" target="_blank" rel="noopener noreferrer">ArgumentException</a>
                   </td>
                   <td>
-                    <span class="parameter">contentType</span> could not be parsed.
-            </td>
+                    <p>
+                      <span class="parameter">args</span> contains more than one <a href="T_MimeKit_IMimeContent.htm">IMimeContent</a> or
+            <a href="https://learn.microsoft.com/dotnet/api/system.io.stream" target="_blank" rel="noopener noreferrer">Stream</a>.</p>
+                    <p>-or-</p>
+                    <p>
+                      <span class="parameter">args</span> contains one or more arguments of an unknown type.</p>
+                  </td>
                 </tr>
               </table>
             </div>

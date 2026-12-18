@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>SmtpCommandException(SmtpErrorCode, SmtpStatusCode, MailboxAddress, String, Exception) Constructor</title>
-    <meta name="Title" content="SmtpCommandException(SmtpErrorCode, SmtpStatusCode, MailboxAddress, String, Exception)" />
-    <meta name="Help.Id" content="M:MailKit.Net.Smtp.SmtpCommandException.#ctor(MailKit.Net.Smtp.SmtpErrorCode,MailKit.Net.Smtp.SmtpStatusCode,MimeKit.MailboxAddress,System.String,System.Exception)" />
+    <title>SmtpCommandException(SmtpErrorCode, SmtpStatusCode, MailboxAddress, String) Constructor</title>
+    <meta name="Title" content="SmtpCommandException(SmtpErrorCode, SmtpStatusCode, MailboxAddress, String)" />
+    <meta name="Help.Id" content="M:MailKit.Net.Smtp.SmtpCommandException.#ctor(MailKit.Net.Smtp.SmtpErrorCode,MailKit.Net.Smtp.SmtpStatusCode,MimeKit.MailboxAddress,System.String)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MailKit.Net.Smtp" />
     <meta name="guid" content="M_MailKit_Net_Smtp_SmtpCommandException__ctor_3" />
     <meta name="Description" content="Initializes a new instance of the class." />
-    <meta name="tocParentId" content="743" />
+    <meta name="tocParentId" content="746" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,19 +103,18 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Smtp<wbr />Command<wbr />Exception(Smtp<wbr />Error<wbr />Code, Smtp<wbr />Status<wbr />Code, Mailbox<wbr />Address, String, Exception) Constructor</h1>
+            <h1>Smtp<wbr />Command<wbr />Exception(Smtp<wbr />Error<wbr />Code, Smtp<wbr />Status<wbr />Code, Mailbox<wbr />Address, String) Constructor</h1>
             <div class="summary">
             Initializes a new instance of the <a href="T_MailKit_Net_Smtp_SmtpCommandException.htm">SmtpCommandException</a> class.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MailKit_Net_Smtp.htm">MailKit.Net.Smtp</a><br /><strong>Assembly:</strong> MailKit (in MailKit.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">SmtpCommandException</span>(
+              <strong>Namespace:</strong> <a href="N_MailKit_Net_Smtp.htm">MailKit.Net.Smtp</a><br /><strong>Assembly:</strong> MailKit (in MailKit.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">SmtpCommandException</span>(
 	<span class="identifier">SmtpErrorCode</span> <span class="parameter">code</span>,
 	<span class="identifier">SmtpStatusCode</span> <span class="parameter">status</span>,
 	<span class="identifier">MailboxAddress</span> <span class="parameter">mailbox</span>,
-	<span class="identifier">string</span> <span class="parameter">message</span>,
-	<span class="identifier">Exception</span> <span class="parameter">innerException</span>
-)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">code</span>  <a href="T_MailKit_Net_Smtp_SmtpErrorCode.htm">SmtpErrorCode</a></dt><dd>The error code.</dd><dt class="has-text-weight-normal"><span class="parameter">status</span>  <a href="T_MailKit_Net_Smtp_SmtpStatusCode.htm">SmtpStatusCode</a></dt><dd>The status code.</dd><dt class="has-text-weight-normal"><span class="parameter">mailbox</span>  <a href="T_MimeKit_MailboxAddress.htm">MailboxAddress</a></dt><dd>The rejected mailbox.</dd><dt class="has-text-weight-normal"><span class="parameter">message</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The error message.</dd><dt class="has-text-weight-normal"><span class="parameter">innerException</span>  <a href="https://learn.microsoft.com/dotnet/api/system.exception" target="_blank" rel="noopener noreferrer">Exception</a></dt><dd>The inner exception.</dd></dl></div>
+	<span class="identifier">string</span> <span class="parameter">message</span>
+)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">code</span>  <a href="T_MailKit_Net_Smtp_SmtpErrorCode.htm">SmtpErrorCode</a></dt><dd>The error code.</dd><dt class="has-text-weight-normal"><span class="parameter">status</span>  <a href="T_MailKit_Net_Smtp_SmtpStatusCode.htm">SmtpStatusCode</a></dt><dd>The status code.</dd><dt class="has-text-weight-normal"><span class="parameter">mailbox</span>  <a href="T_MimeKit_MailboxAddress.htm">MailboxAddress</a></dt><dd>The rejected mailbox.</dd><dt class="has-text-weight-normal"><span class="parameter">message</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The error message.</dd></dl></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
             Creates a new <a href="T_MailKit_Net_Smtp_SmtpCommandException.htm">SmtpCommandException</a>.

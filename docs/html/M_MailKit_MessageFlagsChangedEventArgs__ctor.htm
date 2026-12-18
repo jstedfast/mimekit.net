@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>MessageFlagsChangedEventArgs(Int32, MessageFlags, IReadOnlySet&lt;String&gt;, UInt64) Constructor</title>
-    <meta name="Title" content="MessageFlagsChangedEventArgs(Int32, MessageFlags, IReadOnlySet&lt;String&gt;, UInt64)" />
-    <meta name="Help.Id" content="M:MailKit.MessageFlagsChangedEventArgs.#ctor(System.Int32,MailKit.MessageFlags,System.Collections.Generic.IReadOnlySet{System.String},System.UInt64)" />
+    <title>MessageFlagsChangedEventArgs(Int32, MessageFlags) Constructor</title>
+    <meta name="Title" content="MessageFlagsChangedEventArgs(Int32, MessageFlags)" />
+    <meta name="Help.Id" content="M:MailKit.MessageFlagsChangedEventArgs.#ctor(System.Int32,MailKit.MessageFlags)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MailKit" />
     <meta name="guid" content="M_MailKit_MessageFlagsChangedEventArgs__ctor" />
     <meta name="Description" content="Initializes a new instance of the class." />
-    <meta name="tocParentId" content="351" />
+    <meta name="tocParentId" content="354" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,42 +103,19 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Message<wbr />Flags<wbr />Changed<wbr />Event<wbr />Args(Int<wbr />32, Message<wbr />Flags, IRead<wbr />Only<wbr />Set<span id="LSTE14B3695_0" data-languageSpecificText="cpp=&lt;|cs=&lt;|fs=&lt;|vb=(Of |nu=("></span>String<span id="LSTE14B3695_1" data-languageSpecificText="cpp=&gt;|cs=&gt;|fs=&gt;|vb=)|nu=)"></span>, UInt<wbr />64) Constructor</h1>
+            <h1>Message<wbr />Flags<wbr />Changed<wbr />Event<wbr />Args(Int<wbr />32, Message<wbr />Flags) Constructor</h1>
             <div class="summary">
             Initializes a new instance of the <a href="T_MailKit_MessageFlagsChangedEventArgs.htm">MessageFlagsChangedEventArgs</a> class.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MailKit.htm">MailKit</a><br /><strong>Assembly:</strong> MailKit (in MailKit.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">MessageFlagsChangedEventArgs</span>(
+              <strong>Namespace:</strong> <a href="N_MailKit.htm">MailKit</a><br /><strong>Assembly:</strong> MailKit (in MailKit.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">MessageFlagsChangedEventArgs</span>(
 	<span class="identifier">int</span> <span class="parameter">index</span>,
-	<span class="identifier">MessageFlags</span> <span class="parameter">flags</span>,
-	<span class="identifier">IReadOnlySet</span>&lt;<span class="identifier">string</span>&gt; <span class="parameter">keywords</span>,
-	<span class="identifier">ulong</span> <span class="parameter">modseq</span>
-)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">index</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>The message index.</dd><dt class="has-text-weight-normal"><span class="parameter">flags</span>  <a href="T_MailKit_MessageFlags.htm">MessageFlags</a></dt><dd>The message flags.</dd><dt class="has-text-weight-normal"><span class="parameter">keywords</span>  <a href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlyset-1" target="_blank" rel="noopener noreferrer">IReadOnlySet</a><span id="LSTE14B3695_2" data-languageSpecificText="cpp=&lt;|cs=&lt;|fs=&lt;|vb=(Of |nu=("></span><a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a><span id="LSTE14B3695_3" data-languageSpecificText="cpp=&gt;|cs=&gt;|fs=&gt;|vb=)|nu=)"></span></dt><dd>The user-defined keywords.</dd><dt class="has-text-weight-normal"><span class="parameter">modseq</span>  <a href="https://learn.microsoft.com/dotnet/api/system.uint64" target="_blank" rel="noopener noreferrer">UInt64</a></dt><dd>The modification sequence value.</dd></dl></div>
+	<span class="identifier">MessageFlags</span> <span class="parameter">flags</span>
+)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">index</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>The message index.</dd><dt class="has-text-weight-normal"><span class="parameter">flags</span>  <a href="T_MailKit_MessageFlags.htm">MessageFlags</a></dt><dd>The message flags.</dd></dl></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
             Creates a new <a href="T_MailKit_MessageFlagsChangedEventArgs.htm">MessageFlagsChangedEventArgs</a>.
-            </div>
-            <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDGCSection">
-              <table class="table is-hoverable">
-                <tr>
-                  <td>
-                    <a href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a>
-                  </td>
-                  <td>
-                    <span class="parameter">keywords</span> is <span class="keyword"><span id="LSTE14B3695_4" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
-            </td>
-                </tr>
-                <tr>
-                  <td>
-                    <a href="https://learn.microsoft.com/dotnet/api/system.argumentoutofrangeexception" target="_blank" rel="noopener noreferrer">ArgumentOutOfRangeException</a>
-                  </td>
-                  <td>
-                    <span class="parameter">index</span> is out of range.
-            </td>
-                </tr>
-              </table>
             </div>
             <h2 class="quickLinkHeader">See Also</h2>
             <div id="seeAlsoSection">
@@ -165,9 +142,6 @@
                 </li>
                 <li>
                   <a class="quickLink">Remarks</a>
-                </li>
-                <li>
-                  <a class="quickLink">Exceptions</a>
                 </li>
                 <li>
                   <a class="quickLink">See Also</a>

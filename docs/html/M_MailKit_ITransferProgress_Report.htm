@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>ITransferProgress.Report(Int64, Int64) Method</title>
-    <meta name="Title" content="Report(Int64, Int64)" />
-    <meta name="Help.Id" content="M:MailKit.ITransferProgress.Report(System.Int64,System.Int64)" />
+    <title>ITransferProgress.Report(Int64) Method</title>
+    <meta name="Title" content="Report(Int64)" />
+    <meta name="Help.Id" content="M:MailKit.ITransferProgress.Report(System.Int64)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MailKit" />
     <meta name="guid" content="M_MailKit_ITransferProgress_Report" />
     <meta name="Description" content="Report the progress of the transfer operation." />
-    <meta name="tocParentId" content="270" />
+    <meta name="tocParentId" content="273" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,22 +103,18 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>ITransfer<wbr />Progress<span id="LSTD9B0B2AE_0" data-languageSpecificText="cpp=::|nu=."></span>Report(Int<wbr />64, Int<wbr />64) Method</h1>
+            <h1>ITransfer<wbr />Progress<span id="LST1D84F82C_0" data-languageSpecificText="cpp=::|nu=."></span>Report(Int<wbr />64) Method</h1>
             <div class="summary">
             Report the progress of the transfer operation.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MailKit.htm">MailKit</a><br /><strong>Assembly:</strong> MailKit (in MailKit.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">void</span> <span class="identifier">Report</span>(
-	<span class="identifier">long</span> <span class="parameter">bytesTransferred</span>,
-	<span class="identifier">long</span> <span class="parameter">totalSize</span>
-)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">bytesTransferred</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int64" target="_blank" rel="noopener noreferrer">Int64</a></dt><dd>The number of bytes transferred.</dd><dt class="has-text-weight-normal"><span class="parameter">totalSize</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int64" target="_blank" rel="noopener noreferrer">Int64</a></dt><dd>The total size, in bytes, of the message, part, or stream being transferred.</dd></dl></div>
+              <strong>Namespace:</strong> <a href="N_MailKit.htm">MailKit</a><br /><strong>Assembly:</strong> MailKit (in MailKit.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">void</span> <span class="identifier">Report</span>(
+	<span class="identifier">long</span> <span class="parameter">bytesTransferred</span>
+)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">bytesTransferred</span>  <a href="https://learn.microsoft.com/dotnet/api/system.int64" target="_blank" rel="noopener noreferrer">Int64</a></dt><dd>The number of bytes transferred.</dd></dl></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
               <p>Reports the progress of the transfer operation.</p>
-              <p>This method is only used if the operation knows the size
-            of the message, part, or stream being transferred without doing
-            extra work to calculate it.</p>
             </div>
             <h2 class="quickLinkHeader">See Also</h2>
             <div id="seeAlsoSection">

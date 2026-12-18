@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -225,12 +225,12 @@
           To download only the headers of messages, use
           <a href="Overload_MailKit_Net_Pop3_Pop3Client_GetMessageHeaders.htm">GetMessageHeaders</a>
           (requires the <span class="literal">TOP</span> extension).
-          <a href="M_MailKit_Net_Pop3_Pop3Client_GetMessageSizesAsync.htm">GetMessageSizesAsync</a>
+          <a href="M_MailKit_Net_Pop3_Pop3Client_GetMessageSizes.htm">GetMessageSizes</a>
           returns the size of every message, which can be used to skip unusually large messages.
         </p>
               <p>
           To process very large messages without loading them entirely into memory, use
-          <a href="M_MailKit_Net_Pop3_Pop3Client_GetStreamAsync.htm">GetStreamAsync</a>
+          <a href="Overload_MailKit_Net_Pop3_Pop3Client_GetStreamsAsync.htm">GetStreamsAsync</a>
           to get the raw message stream and copy it directly to disk.
         </p>
             </div>
@@ -297,14 +297,14 @@
           <a href="M_MailKit_Net_Pop3_Pop3Client_DeleteAllMessages.htm">DeleteAllMessages</a>
           only <em>mark</em> messages for deletion. The messages are not actually removed
           until the session ends cleanly by calling
-          <a href="M_MailKit_Net_Pop3_Pop3Client_Disconnect.htm">Disconnect</a>
+          <a href="M_MailKit_Net_Pop3_Pop3Client_DisconnectAsync.htm">DisconnectAsync</a>
           with <span class="code">quit</span> set to <span class="code">true</span>, which sends the
           <span class="literal">QUIT</span> command.
         </p>
               <p>
           If the connection is dropped, or if you disconnect without sending <span class="literal">QUIT</span>, the
           messages remain in the spool. You can also undo all pending deletions by calling
-          <a href="M_MailKit_Net_Pop3_Pop3Client_Reset.htm">Reset</a>.
+          <a href="M_MailKit_Net_Pop3_Pop3Client_ResetAsync.htm">ResetAsync</a>.
         </p>
               <article class="message is-info">
                 <div class="message-header">

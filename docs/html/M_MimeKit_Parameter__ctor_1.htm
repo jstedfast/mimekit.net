@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>Parameter(String, String) Constructor</title>
-    <meta name="Title" content="Parameter(String, String)" />
-    <meta name="Help.Id" content="M:MimeKit.Parameter.#ctor(System.String,System.String)" />
+    <title>Parameter(String, String, String) Constructor</title>
+    <meta name="Title" content="Parameter(String, String, String)" />
+    <meta name="Help.Id" content="M:MimeKit.Parameter.#ctor(System.String,System.String,System.String)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MimeKit" />
     <meta name="guid" content="M_MimeKit_Parameter__ctor_1" />
     <meta name="Description" content="Initialize a new instance of the class." />
-    <meta name="tocParentId" content="1187" />
+    <meta name="tocParentId" content="1190" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,22 +103,23 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Parameter(String, String) Constructor</h1>
+            <h1>Parameter(String, String, String) Constructor</h1>
             <div class="summary">
             Initialize a new instance of the <a href="T_MimeKit_Parameter.htm">Parameter</a> class.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit.htm">MimeKit</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">Parameter</span>(
+              <strong>Namespace:</strong> <a href="N_MimeKit.htm">MimeKit</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">Parameter</span>(
+	<span class="identifier">string</span> <span class="parameter">charset</span>,
 	<span class="identifier">string</span> <span class="parameter">name</span>,
 	<span class="identifier">string</span> <span class="parameter">value</span>
-)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">name</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The parameter name.</dd><dt class="has-text-weight-normal"><span class="parameter">value</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The parameter value.</dd></dl></div>
+)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">charset</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The character encoding.</dd><dt class="has-text-weight-normal"><span class="parameter">name</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The parameter name.</dd><dt class="has-text-weight-normal"><span class="parameter">value</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The parameter value.</dd></dl></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
             Creates a new parameter with the specified name and value.
             </div>
             <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDECSection">
+            <div id="IDFCSection">
               <table class="table is-hoverable">
                 <tr>
                   <td>
@@ -126,10 +127,13 @@
                   </td>
                   <td>
                     <p>
-                      <span class="parameter">name</span> is <span class="keyword"><span id="LST2CA6FEAE_0" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
+                      <span class="parameter">charset</span> is <span class="keyword"><span id="LST45189D61_0" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
                     <p>-or-</p>
                     <p>
-                      <span class="parameter">value</span> is <span class="keyword"><span id="LST2CA6FEAE_1" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
+                      <span class="parameter">name</span> is <span class="keyword"><span id="LST45189D61_1" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
+                    <p>-or-</p>
+                    <p>
+                      <span class="parameter">value</span> is <span class="keyword"><span id="LST45189D61_2" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
                   </td>
                 </tr>
                 <tr>
@@ -138,6 +142,14 @@
                   </td>
                   <td>
                     <span class="parameter">name</span> contains illegal characters.
+            </td>
+                </tr>
+                <tr>
+                  <td>
+                    <a href="https://learn.microsoft.com/dotnet/api/system.notsupportedexception" target="_blank" rel="noopener noreferrer">NotSupportedException</a>
+                  </td>
+                  <td>
+                    <span class="parameter">charset</span> is not supported.
             </td>
                 </tr>
               </table>

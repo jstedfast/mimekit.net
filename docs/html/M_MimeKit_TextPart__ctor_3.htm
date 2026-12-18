@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>TextPart(String, Object[]) Constructor</title>
-    <meta name="Title" content="TextPart(String, Object[])" />
-    <meta name="Help.Id" content="M:MimeKit.TextPart.#ctor(System.String,System.Object[])" />
+    <title>TextPart(String) Constructor</title>
+    <meta name="Title" content="TextPart(String)" />
+    <meta name="Help.Id" content="M:MimeKit.TextPart.#ctor(System.String)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MimeKit" />
     <meta name="guid" content="M_MimeKit_TextPart__ctor_3" />
     <meta name="Description" content="Initialize a new instance of the class with the specified text subtype." />
-    <meta name="tocParentId" content="1218" />
+    <meta name="tocParentId" content="1221" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,17 +103,16 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Text<wbr />Part(String, <span id="LSTF44692FD_0" data-languageSpecificText="cpp=array&lt;"></span>Object<span id="LSTF44692FD_1" data-languageSpecificText="cpp=&gt;|vb=()|nu=[]"></span>) Constructor</h1>
+            <h1>Text<wbr />Part(String) Constructor</h1>
             <div class="summary">
             Initialize a new instance of the <a href="T_MimeKit_TextPart.htm">TextPart</a>
             class with the specified text subtype.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit.htm">MimeKit</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">TextPart</span>(
-	<span class="identifier">string</span> <span class="parameter">subtype</span>,
-	<span class="keyword">params</span> <span class="identifier">Object</span>[] <span class="parameter">args</span>
-)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">subtype</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The media subtype.</dd><dt class="has-text-weight-normal"><span class="parameter">args</span>  <span id="LSTF44692FD_2" data-languageSpecificText="cpp=array&lt;"></span><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a><span id="LSTF44692FD_3" data-languageSpecificText="cpp=&gt;|vb=()|nu=[]"></span></dt><dd>An array of initialization parameters: headers, charset encoding and text.</dd></dl></div>
+              <strong>Namespace:</strong> <a href="N_MimeKit.htm">MimeKit</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">TextPart</span>(
+	<span class="identifier">string</span> <span class="parameter">subtype</span>
+)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">subtype</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The media subtype.</dd></dl></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
               <p>Creates a new <a href="T_MimeKit_TextPart.htm">TextPart</a> with the specified subtype.</p>
@@ -135,34 +134,15 @@
               </article>
             </div>
             <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDECSection">
+            <div id="IDDCSection">
               <table class="table is-hoverable">
                 <tr>
                   <td>
                     <a href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a>
                   </td>
                   <td>
-                    <p>
-                      <span class="parameter">subtype</span> is <span class="keyword"><span id="LSTF44692FD_4" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
-                    <p>-or-</p>
-                    <p>
-                      <span class="parameter">args</span> is <span class="keyword"><span id="LSTF44692FD_5" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
-                  </td>
-                </tr>
-                <tr>
-                  <td>
-                    <a href="https://learn.microsoft.com/dotnet/api/system.argumentexception" target="_blank" rel="noopener noreferrer">ArgumentException</a>
-                  </td>
-                  <td>
-                    <p>
-                      <span class="parameter">args</span> contains more than one <a href="https://learn.microsoft.com/dotnet/api/system.text.encoding" target="_blank" rel="noopener noreferrer">Encoding</a>.</p>
-                    <p>-or-</p>
-                    <p>
-                      <span class="parameter">args</span> contains more than one <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a>.</p>
-                    <p>-or-</p>
-                    <p>
-                      <span class="parameter">args</span> contains one or more arguments of an unknown type.</p>
-                  </td>
+                    <span class="parameter">subtype</span> is <span class="keyword"><span id="LSTAD14856A_0" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
+            </td>
                 </tr>
               </table>
             </div>

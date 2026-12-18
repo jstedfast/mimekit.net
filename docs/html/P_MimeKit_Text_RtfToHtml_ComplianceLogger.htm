@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -30,7 +30,7 @@
     <meta name="container" content="MimeKit.Text" />
     <meta name="guid" content="P_MimeKit_Text_RtfToHtml_ComplianceLogger" />
     <meta name="Description" content="Get or set the logger to use for reporting RTF compliance violations." />
-    <meta name="tocParentId" content="1853" />
+    <meta name="tocParentId" content="1894" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -109,14 +109,13 @@
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit_Text.htm">MimeKit.Text</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">IRtfComplianceLogger</span>? <span class="identifier">ComplianceLogger</span> { <span class="keyword">get</span>; <span class="keyword">set</span>; }</code></pre></div></div><h4>Property Value</h4><a href="T_MimeKit_Text_IRtfComplianceLogger.htm">IRtfComplianceLogger</a><br />The RTF compliance logger.</div>
+              <strong>Namespace:</strong> <a href="N_MimeKit_Text.htm">MimeKit.Text</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">IRtfComplianceLogger</span>? <span class="identifier">ComplianceLogger</span> { <span class="keyword">get</span>; <span class="keyword">set</span>; }</code></pre></div></div><h4>Property Value</h4><a href="T_MimeKit_Text_IRtfComplianceLogger.htm">IRtfComplianceLogger</a><br />The RTF compliance logger.</div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
               <p>Gets or sets the logger to use for reporting RTF compliance violations.</p>
               <p>Violations are reported as they are encountered during <a href="M_MimeKit_Text_RtfToHtml_Convert.htm">Convert(TextReader, TextWriter)</a>.
-            When the value is <span class="keyword"><span id="LST44EE9D5_1" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span> (the default), no compliance checks are performed.</p>
-              <p>Only the RTF itself is checked; HTML that is extracted from the document (see
-            <a href="P_MimeKit_Text_RtfToHtml_ExtractEncapsulatedHtml.htm">ExtractEncapsulatedHtml</a>) is not.</p>
+            When the value is <span class="keyword"><span id="LST44EE9D5_1" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span> (the default), no RTF compliance checks are performed.</p>
+              <p>To report issues in extracted HTML, use <a href="P_MimeKit_Text_RtfToHtml_HtmlComplianceLogger.htm">HtmlComplianceLogger</a>.</p>
             </div>
             <h2 class="quickLinkHeader">See Also</h2>
             <div id="seeAlsoSection">

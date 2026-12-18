@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>MessageThreader.Thread(IEnumerable&lt;IMessageSummary&gt;, ThreadingAlgorithm, IList&lt;OrderBy&gt;) Method</title>
-    <meta name="Title" content="Thread(IEnumerable&lt;IMessageSummary&gt;, ThreadingAlgorithm, IList&lt;OrderBy&gt;)" />
-    <meta name="Help.Id" content="M:MailKit.MessageThreader.Thread(System.Collections.Generic.IEnumerable{MailKit.IMessageSummary},MailKit.ThreadingAlgorithm,System.Collections.Generic.IList{MailKit.Search.OrderBy})" />
+    <title>MessageThreader.Thread(IEnumerable&lt;IMessageSummary&gt;, ThreadingAlgorithm) Method</title>
+    <meta name="Title" content="Thread(IEnumerable&lt;IMessageSummary&gt;, ThreadingAlgorithm)" />
+    <meta name="Help.Id" content="M:MailKit.MessageThreader.Thread(System.Collections.Generic.IEnumerable{MailKit.IMessageSummary},MailKit.ThreadingAlgorithm)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MailKit" />
     <meta name="guid" content="M_MailKit_MessageThreader_Thread" />
-    <meta name="Description" content="Threads the messages according to the specified threading algorithm and sorts the resulting threads by the specified ordering." />
-    <meta name="tocParentId" content="374" />
+    <meta name="Description" content="Thread the messages according to the specified threading algorithm." />
+    <meta name="tocParentId" content="377" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,37 +103,30 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Message<wbr />Threader<span id="LSTE278EB3D_0" data-languageSpecificText="cpp=::|nu=."></span>Thread(IEnumerable<span id="LSTE278EB3D_1" data-languageSpecificText="cpp=&lt;|cs=&lt;|fs=&lt;|vb=(Of |nu=("></span>IMessage<wbr />Summary<span id="LSTE278EB3D_2" data-languageSpecificText="cpp=&gt;|cs=&gt;|fs=&gt;|vb=)|nu=)"></span>, Threading<wbr />Algorithm, IList<span id="LSTE278EB3D_3" data-languageSpecificText="cpp=&lt;|cs=&lt;|fs=&lt;|vb=(Of |nu=("></span>Order<wbr />By<span id="LSTE278EB3D_4" data-languageSpecificText="cpp=&gt;|cs=&gt;|fs=&gt;|vb=)|nu=)"></span>) Method</h1>
+            <h1>Message<wbr />Threader<span id="LST1AF111CB_0" data-languageSpecificText="cpp=::|nu=."></span>Thread(IEnumerable<span id="LST1AF111CB_1" data-languageSpecificText="cpp=&lt;|cs=&lt;|fs=&lt;|vb=(Of |nu=("></span>IMessage<wbr />Summary<span id="LST1AF111CB_2" data-languageSpecificText="cpp=&gt;|cs=&gt;|fs=&gt;|vb=)|nu=)"></span>, Threading<wbr />Algorithm) Method</h1>
             <div class="summary">
-            Threads the messages according to the specified threading algorithm
-            and sorts the resulting threads by the specified ordering.
+            Thread the messages according to the specified threading algorithm.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MailKit.htm">MailKit</a><br /><strong>Assembly:</strong> MailKit (in MailKit.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">static</span> <span class="identifier">IList</span>&lt;<span class="identifier">MessageThread</span>&gt; <span class="identifier">Thread</span>(
+              <strong>Namespace:</strong> <a href="N_MailKit.htm">MailKit</a><br /><strong>Assembly:</strong> MailKit (in MailKit.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">static</span> <span class="identifier">IList</span>&lt;<span class="identifier">MessageThread</span>&gt; <span class="identifier">Thread</span>(
 	<span class="keyword">this</span> <span class="identifier">IEnumerable</span>&lt;<span class="identifier">IMessageSummary</span>&gt; <span class="parameter">messages</span>,
-	<span class="identifier">ThreadingAlgorithm</span> <span class="parameter">algorithm</span>,
-	<span class="identifier">IList</span>&lt;<span class="identifier">OrderBy</span>&gt; <span class="parameter">orderBy</span>
-)</code></pre></div></div><h4 class="quickLinkHeader">Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">messages</span>  <a href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1" target="_blank" rel="noopener noreferrer">IEnumerable</a><span id="LSTE278EB3D_5" data-languageSpecificText="cpp=&lt;|cs=&lt;|fs=&lt;|vb=(Of |nu=("></span><a href="T_MailKit_IMessageSummary.htm">IMessageSummary</a><span id="LSTE278EB3D_6" data-languageSpecificText="cpp=&gt;|cs=&gt;|fs=&gt;|vb=)|nu=)"></span></dt><dd>The messages.</dd><dt class="has-text-weight-normal"><span class="parameter">algorithm</span>  <a href="T_MailKit_ThreadingAlgorithm.htm">ThreadingAlgorithm</a></dt><dd>The threading algorithm.</dd><dt class="has-text-weight-normal"><span class="parameter">orderBy</span>  <a href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ilist-1" target="_blank" rel="noopener noreferrer">IList</a><span id="LSTE278EB3D_7" data-languageSpecificText="cpp=&lt;|cs=&lt;|fs=&lt;|vb=(Of |nu=("></span><a href="T_MailKit_Search_OrderBy.htm">OrderBy</a><span id="LSTE278EB3D_8" data-languageSpecificText="cpp=&gt;|cs=&gt;|fs=&gt;|vb=)|nu=)"></span></dt><dd>The requested sort ordering.</dd></dl><h4 class="quickLinkHeader">Return Value</h4><a href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ilist-1" target="_blank" rel="noopener noreferrer">IList</a><span id="LSTE278EB3D_9" data-languageSpecificText="cpp=&lt;|cs=&lt;|fs=&lt;|vb=(Of |nu=("></span><a href="T_MailKit_MessageThread.htm">MessageThread</a><span id="LSTE278EB3D_10" data-languageSpecificText="cpp=&gt;|cs=&gt;|fs=&gt;|vb=)|nu=)"></span><br />The threaded messages.<h4 class="quickLinkHeader">Usage Note</h4>In Visual Basic and C#, you can call this method as an instance method on any object of type <a href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1" target="_blank" rel="noopener noreferrer">IEnumerable</a><span id="LSTE278EB3D_11" data-languageSpecificText="cpp=&lt;|cs=&lt;|fs=&lt;|vb=(Of |nu=("></span><a href="T_MailKit_IMessageSummary.htm">IMessageSummary</a><span id="LSTE278EB3D_12" data-languageSpecificText="cpp=&gt;|cs=&gt;|fs=&gt;|vb=)|nu=)"></span>. When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="https://docs.microsoft.com/dotnet/visual-basic/programming-guide/language-features/procedures/extension-methods" target="_blank" rel="noopener noreferrer">Extension Methods (Visual Basic)</a> or <a href="https://docs.microsoft.com/dotnet/csharp/programming-guide/classes-and-structs/extension-methods" target="_blank" rel="noopener noreferrer">Extension Methods (C# Programming Guide)</a>.</div>
+	<span class="identifier">ThreadingAlgorithm</span> <span class="parameter">algorithm</span>
+)</code></pre></div></div><h4 class="quickLinkHeader">Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">messages</span>  <a href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1" target="_blank" rel="noopener noreferrer">IEnumerable</a><span id="LST1AF111CB_3" data-languageSpecificText="cpp=&lt;|cs=&lt;|fs=&lt;|vb=(Of |nu=("></span><a href="T_MailKit_IMessageSummary.htm">IMessageSummary</a><span id="LST1AF111CB_4" data-languageSpecificText="cpp=&gt;|cs=&gt;|fs=&gt;|vb=)|nu=)"></span></dt><dd>The messages.</dd><dt class="has-text-weight-normal"><span class="parameter">algorithm</span>  <a href="T_MailKit_ThreadingAlgorithm.htm">ThreadingAlgorithm</a></dt><dd>The threading algorithm.</dd></dl><h4 class="quickLinkHeader">Return Value</h4><a href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ilist-1" target="_blank" rel="noopener noreferrer">IList</a><span id="LST1AF111CB_5" data-languageSpecificText="cpp=&lt;|cs=&lt;|fs=&lt;|vb=(Of |nu=("></span><a href="T_MailKit_MessageThread.htm">MessageThread</a><span id="LST1AF111CB_6" data-languageSpecificText="cpp=&gt;|cs=&gt;|fs=&gt;|vb=)|nu=)"></span><br />The threaded messages.<h4 class="quickLinkHeader">Usage Note</h4>In Visual Basic and C#, you can call this method as an instance method on any object of type <a href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1" target="_blank" rel="noopener noreferrer">IEnumerable</a><span id="LST1AF111CB_7" data-languageSpecificText="cpp=&lt;|cs=&lt;|fs=&lt;|vb=(Of |nu=("></span><a href="T_MailKit_IMessageSummary.htm">IMessageSummary</a><span id="LST1AF111CB_8" data-languageSpecificText="cpp=&gt;|cs=&gt;|fs=&gt;|vb=)|nu=)"></span>. When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="https://docs.microsoft.com/dotnet/visual-basic/programming-guide/language-features/procedures/extension-methods" target="_blank" rel="noopener noreferrer">Extension Methods (Visual Basic)</a> or <a href="https://docs.microsoft.com/dotnet/csharp/programming-guide/classes-and-structs/extension-methods" target="_blank" rel="noopener noreferrer">Extension Methods (C# Programming Guide)</a>.</div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
-            Threads the messages according to the specified threading algorithm
-            and sorts the resulting threads by the specified ordering.
+            Thread the messages according to the specified threading algorithm.
             </div>
             <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDGCSection">
+            <div id="IDFCSection">
               <table class="table is-hoverable">
                 <tr>
                   <td>
                     <a href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a>
                   </td>
                   <td>
-                    <p>
-                      <span class="parameter">messages</span> is <span class="keyword"><span id="LSTE278EB3D_13" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
-                    <p>-or-</p>
-                    <p>
-                      <span class="parameter">orderBy</span> is <span class="keyword"><span id="LSTE278EB3D_14" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
-                  </td>
+                    <span class="parameter">messages</span> is <span class="keyword"><span id="LST1AF111CB_9" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
+            </td>
                 </tr>
                 <tr>
                   <td>
@@ -148,12 +141,8 @@
                     <a href="https://learn.microsoft.com/dotnet/api/system.argumentexception" target="_blank" rel="noopener noreferrer">ArgumentException</a>
                   </td>
                   <td>
-                    <p>
-                      <span class="parameter">messages</span> contains one or more items that is missing information needed for threading or sorting.</p>
-                    <p>-or-</p>
-                    <p>
-                      <span class="parameter">orderBy</span> is an empty list.</p>
-                  </td>
+                    <span class="parameter">messages</span> contains one or more items that is missing information needed for threading.
+            </td>
                 </tr>
               </table>
             </div>

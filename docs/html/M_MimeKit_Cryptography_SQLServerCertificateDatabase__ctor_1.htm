@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>SQLServerCertificateDatabase(DbConnection, String) Constructor</title>
-    <meta name="Title" content="SQLServerCertificateDatabase(DbConnection, String)" />
-    <meta name="Help.Id" content="M:MimeKit.Cryptography.SQLServerCertificateDatabase.#ctor(System.Data.Common.DbConnection,System.String)" />
+    <title>SQLServerCertificateDatabase(DbConnection, String, SecureRandom) Constructor</title>
+    <meta name="Title" content="SQLServerCertificateDatabase(DbConnection, String, SecureRandom)" />
+    <meta name="Help.Id" content="M:MimeKit.Cryptography.SQLServerCertificateDatabase.#ctor(System.Data.Common.DbConnection,System.String,Org.BouncyCastle.Security.SecureRandom)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MimeKit.Cryptography" />
     <meta name="guid" content="M_MimeKit_Cryptography_SQLServerCertificateDatabase__ctor_1" />
     <meta name="Description" content="Initialize a new instance of the class." />
-    <meta name="tocParentId" content="1523" />
+    <meta name="tocParentId" content="1560" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,22 +103,23 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>SQLServer<wbr />Certificate<wbr />Database(Db<wbr />Connection, String) Constructor</h1>
+            <h1>SQLServer<wbr />Certificate<wbr />Database(Db<wbr />Connection, String, SecureRandom) Constructor</h1>
             <div class="summary">
             Initialize a new instance of the <a href="T_MimeKit_Cryptography_SQLServerCertificateDatabase.htm">SQLServerCertificateDatabase</a> class.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit_Cryptography.htm">MimeKit.Cryptography</a><br /><strong>Assembly:</strong> MimeKit.Cryptography (in MimeKit.Cryptography.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">SQLServerCertificateDatabase</span>(
+              <strong>Namespace:</strong> <a href="N_MimeKit_Cryptography.htm">MimeKit.Cryptography</a><br /><strong>Assembly:</strong> MimeKit.Cryptography (in MimeKit.Cryptography.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">SQLServerCertificateDatabase</span>(
 	<span class="identifier">DbConnection</span> <span class="parameter">connection</span>,
-	<span class="identifier">string</span> <span class="parameter">password</span>
-)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">connection</span>  <a href="https://learn.microsoft.com/dotnet/api/system.data.common.dbconnection" target="_blank" rel="noopener noreferrer">DbConnection</a></dt><dd>The SQL Server connection.</dd><dt class="has-text-weight-normal"><span class="parameter">password</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The password used for encrypting and decrypting the private keys.</dd></dl></div>
+	<span class="identifier">string</span> <span class="parameter">password</span>,
+	<span class="identifier">SecureRandom</span> <span class="parameter">random</span>
+)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">connection</span>  <a href="https://learn.microsoft.com/dotnet/api/system.data.common.dbconnection" target="_blank" rel="noopener noreferrer">DbConnection</a></dt><dd>The SQL Server connection.</dd><dt class="has-text-weight-normal"><span class="parameter">password</span>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>The password used for encrypting and decrypting the private keys.</dd><dt class="has-text-weight-normal"><span class="parameter">random</span>  <span class="noLink">SecureRandom</span></dt><dd>The secure pseudo-random number generator.</dd></dl></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
             Creates a new <a href="T_MimeKit_Cryptography_SQLServerCertificateDatabase.htm">SQLServerCertificateDatabase</a> using the provided SQL Server database connection.
             </div>
             <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDECSection">
+            <div id="IDFCSection">
               <table class="table is-hoverable">
                 <tr>
                   <td>
@@ -126,10 +127,13 @@
                   </td>
                   <td>
                     <p>
-                      <span class="parameter">connection</span> is <span class="keyword"><span id="LST2C2ED668_0" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
+                      <span class="parameter">connection</span> is <span class="keyword"><span id="LST3BF9A77A_0" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
                     <p>-or-</p>
                     <p>
-                      <span class="parameter">password</span> is <span class="keyword"><span id="LST2C2ED668_1" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
+                      <span class="parameter">password</span> is <span class="keyword"><span id="LST3BF9A77A_1" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
+                    <p>-or-</p>
+                    <p>
+                      <span class="parameter">random</span> is <span class="keyword"><span id="LST3BF9A77A_2" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.</p>
                   </td>
                 </tr>
               </table>

@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -23,14 +23,14 @@
     <script src="../scripts/highlight.min.js?v=50DD4085"></script>
     <script src="../scripts/themeSwitcher.js?v=50DD4085"></script>
     <script src="../scripts/presentationStyle.js?v=50DD4085"></script>
-    <title>ReplaceRequest(MimeMessage, MessageFlags) Constructor</title>
-    <meta name="Title" content="ReplaceRequest(MimeMessage, MessageFlags)" />
-    <meta name="Help.Id" content="M:MailKit.ReplaceRequest.#ctor(MimeKit.MimeMessage,MailKit.MessageFlags)" />
+    <title>ReplaceRequest(MimeMessage, MessageFlags, DateTimeOffset) Constructor</title>
+    <meta name="Title" content="ReplaceRequest(MimeMessage, MessageFlags, DateTimeOffset)" />
+    <meta name="Help.Id" content="M:MailKit.ReplaceRequest.#ctor(MimeKit.MimeMessage,MailKit.MessageFlags,System.DateTimeOffset)" />
     <meta name="Help.ContentType" content="Reference" />
     <meta name="container" content="MailKit" />
     <meta name="guid" content="M_MailKit_ReplaceRequest__ctor_3" />
     <meta name="Description" content="Initializes a new instance of the class." />
-    <meta name="tocParentId" content="412" />
+    <meta name="tocParentId" content="415" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -103,29 +103,30 @@
           </div>
           <div id="Resizer" class="toc-resizer"></div>
           <div id="TopicContent" class="column content is-7 toc-resizable-content">
-            <h1>Replace<wbr />Request(Mime<wbr />Message, Message<wbr />Flags) Constructor</h1>
+            <h1>Replace<wbr />Request(Mime<wbr />Message, Message<wbr />Flags, Date<wbr />Time<wbr />Offset) Constructor</h1>
             <div class="summary">
             Initializes a new instance of the <a href="T_MailKit_ReplaceRequest.htm">ReplaceRequest</a> class.
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MailKit.htm">MailKit</a><br /><strong>Assembly:</strong> MailKit (in MailKit.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">ReplaceRequest</span>(
+              <strong>Namespace:</strong> <a href="N_MailKit.htm">MailKit</a><br /><strong>Assembly:</strong> MailKit (in MailKit.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="identifier">ReplaceRequest</span>(
 	<span class="identifier">MimeMessage</span> <span class="parameter">message</span>,
-	<span class="identifier">MessageFlags</span> <span class="parameter">flags</span> = <span class="identifier">MessageFlags</span>.None
-)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">message</span>  <a href="T_MimeKit_MimeMessage.htm">MimeMessage</a></dt><dd>The message.</dd><dt class="has-text-weight-normal"><span class="parameter">flags</span>  <a href="T_MailKit_MessageFlags.htm">MessageFlags</a>  (Optional)</dt><dd>The message flags.</dd></dl></div>
+	<span class="identifier">MessageFlags</span> <span class="parameter">flags</span>,
+	<span class="identifier">DateTimeOffset</span> <span class="parameter">internalDate</span>
+)</code></pre></div></div><h4>Parameters</h4><dl><dt class="has-text-weight-normal"><span class="parameter">message</span>  <a href="T_MimeKit_MimeMessage.htm">MimeMessage</a></dt><dd>The message.</dd><dt class="has-text-weight-normal"><span class="parameter">flags</span>  <a href="T_MailKit_MessageFlags.htm">MessageFlags</a></dt><dd>The message flags.</dd><dt class="has-text-weight-normal"><span class="parameter">internalDate</span>  <a href="https://learn.microsoft.com/dotnet/api/system.datetimeoffset" target="_blank" rel="noopener noreferrer">DateTimeOffset</a></dt><dd>The internal date of the message.</dd></dl></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
             Creates a new <a href="T_MailKit_ReplaceRequest.htm">ReplaceRequest</a>.
             </div>
             <h2 class="quickLinkHeader">Exceptions</h2>
-            <div id="IDECSection">
+            <div id="IDFCSection">
               <table class="table is-hoverable">
                 <tr>
                   <td>
                     <a href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a>
                   </td>
                   <td>
-                    <span class="parameter">message</span> is <span class="keyword"><span id="LST28713D7E_0" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
+                    <span class="parameter">message</span> is <span class="keyword"><span id="LST3014C92_0" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
             </td>
                 </tr>
               </table>

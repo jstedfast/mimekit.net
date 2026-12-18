@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html []>
+﻿<!DOCTYPE html >
 <html lang="en-US" data-theme="light">
   <head><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7CEM3SL1V"></script>
@@ -30,7 +30,7 @@
     <meta name="container" content="MimeKit.Text" />
     <meta name="guid" content="T_MimeKit_Text_HtmlComplianceViolation" />
     <meta name="Description" content="An enumeration of potential HTML compliance violations." />
-    <meta name="tocParentId" content="1738" />
+    <meta name="tocParentId" content="1775" />
   </head>
   <body>
     <header class="pageHeader" id="Header">
@@ -109,7 +109,7 @@
             </div>
             <h2 class="quickLinkHeader">Definition</h2>
             <div id="IDBSection">
-              <strong>Namespace:</strong> <a href="N_MimeKit_Text.htm">MimeKit.Text</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.0.0<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">enum</span> <span class="identifier">HtmlComplianceViolation</span></code></pre></div></div></div>
+              <strong>Namespace:</strong> <a href="N_MimeKit_Text.htm">MimeKit.Text</a><br /><strong>Assembly:</strong> MimeKit.Core (in MimeKit.Core.dll) Version: 5.1.1<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">enum</span> <span class="identifier">HtmlComplianceViolation</span></code></pre></div></div></div>
             <h2 class="quickLinkHeader">Remarks</h2>
             <div id="IDBCSection">
               <p>An enumeration of the parse errors defined by the tokenization section of the HTML Living
@@ -471,6 +471,13 @@
                   <td>49</td>
                   <td>
             The attributes of a start tag were added to an existing element.
+            </td>
+                </tr>
+                <tr>
+                  <td>FormattingRecoveryLimitExceeded</td>
+                  <td>50</td>
+                  <td>
+            Tracking active formatting reliably would exceed the recovery budget.
             </td>
                 </tr>
                 <tr>
